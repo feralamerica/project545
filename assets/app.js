@@ -83,6 +83,7 @@ function renderDashboard(){
   box.innerHTML = `
   <div class="sechead"><h3>Start anywhere</h3></div>
   <div class="paths">${paths()}</div>
+  ${patterns()}
   <div class="sechead"><h3>What DOJ has on file today</h3></div>
   <p class="lede">The left column is DOJ's docket as of the last sync; the right column is the curated money and the newest registrants. Everything links to its filing.</p>
   <div class="grid2">
@@ -103,7 +104,7 @@ function renderDashboard(){
       <div class="panel"><h3>Newest active Israel registrants <a class="more" href="#registrants">all →</a></h3>
         <div class="feed">${newest.map(r => `<div class="frow"><span class="d">${esc(fmtD(r.registered))}</span><span><span class="r"><a href="#registrant=${r.reg}">${esc(r.name)}</a></span>${r.leg ? ' <span class="badge b-red">Project 545</span>' : ''}<div class="m">${esc((r.principals.find(p=>p.israel)||{}).name||'')}</div></span><span class="t"><span class="badge b-gray">#${r.reg}</span></span></div>`).join('')}</div>
       </div>
-      <div class="panel"><h3>The nine legs <a class="more" href="#network">pipeline →</a></h3>
+      <div class="panel"><h3>The ten legs <a class="more" href="#network">pipeline →</a></h3>
         <div class="feed">${C.legs.map(l => { const r = REG[l.fara]; return `<div class="frow"><span class="d">#${l.fara}</span><span><span class="r"><a href="${legHref(l)}">${esc(l.n)}</a></span>${draft(l)}<div class="m">${esc(l.money)}</div></span><span class="t"><span class="m">${r ? esc(r.docs.length+' docs · last '+fmtD(r.latest_doc)) : ''}</span></span></div>`; }).join('')}</div>
       </div>
     </div>
@@ -309,7 +310,7 @@ function renderShock(){
     {href:'#payouts', n:(unitem/1e6).toFixed(2), l:'Not itemized', d:`${fmtM(P.received)} reported received, ${fmtM(P.filed_total)} itemized as paid out. By my calculation the filings do not say where the difference sits.`, to:unitem/1e6, dec:2, pre:'$', sf:'M'},
   ];
   $('#shock').innerHTML = `<div class="shock">${tiles.map(t => `<a class="sk${t.hot?' hot':''}" href="${t.href}"><div class="n"><span class="cu" data-to="${t.to}" data-dec="${t.dec}" data-pre="${t.pre}" data-sf="${t.sf}">${t.pre}${Number(t.to).toFixed(t.dec)}${t.sf}</span>${t.small?`<small>${t.small}</small>`:''}</div><div class="l">${esc(t.l)}</div><div class="d">${esc(t.d)}</div></a>`).join('')}</div>
-  <div class="shocknote">Sources: FARA #7649 supplemental statements and Exhibit A/Bs; live site scan, Nov 2026.</div>
+  <div class="shocknote">Sources: FARA #7649 supplemental statements and Exhibit A/Bs; live site scan, Dec 24, 2026.</div>
   <div class="ctas"><a class="btn btn-red" href="#payouts">Follow the money</a><a class="btn btn-ghost" href="#network">Trace the pipeline</a><a class="btn btn-ghost" href="#ctxnet">Open the CTX network</a></div>`;
   const reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
   if (reduce) return;
@@ -324,13 +325,30 @@ function paths(){
   const P = C.payouts;
   const items = [
     ['#payouts','Follow the money','The Payouts', P ? `Who got the ${fmtM(P.filed_total)} Clock Tower X paid out, and when.` : 'Who got paid, and when.'],
-    ['#network','Map the routes','The Pipeline', 'Nine registered legs, three ways the money travels.'],
-    ['#ctxnet','Read the output','CTX Network', 'Nine sites, 1,431 reported items, one dominant byline.'],
+    ['#network','Map the routes','The Pipeline', 'Ten registered legs, eight active, three ways the money travels.'],
+    ['#ctxnet','Read the output','The Networks', 'Nine Clock Tower X sites, three Piro sites, and what they publish.'],
     ['#cast','Meet them','The Cast', 'The people and firms the filings put on the record.'],
     ['#timeline','Replay it','The Timeline', 'From the 545 million shekel budget to this week.'],
     ['#filings','Check my work',`${nDocs} Filings`, 'Every document DOJ holds on Israel registrants, searchable and linked.'],
   ];
   return items.map(([h,k,t,d]) => `<a class="path" href="${h}"><div class="k">${esc(k)}</div><h3>${esc(t)}</h3><p>${esc(d)}</p><span class="go">Open →</span></a>`).join('');
+}
+
+/* ---------- patterns panel (curated.patterns) ---------- */
+function patterns(){
+  const Q = C.patterns; if (!Q) return '';
+  return `<div class="sechead"><h3>New patterns in the filings</h3></div>
+  <p class="lede">What changed as of ${esc(Q.asof)}. Each one links to the document it comes from.</p>
+  <div class="patgrid">${Q.items.map(p => `<div class="panel pat"><h3>${esc(p.k)}</h3><p>${esc(p.t)}</p>${docLinks(p.docs)}${p.href?`<div><a href="${p.href}">See the networks →</a></div>`:''}</div>`).join('')}</div>`;
+}
+function secondNetwork(){
+  const S = C.second_network; if (!S) return '';
+  return `<h2 id="pironet" style="margin-top:44px">Piro: The Second Network</h2>
+  <p class="lede">Piro, Inc. (FARA #<a href="#registrant=7732">7732</a>) files material from three websites, distributed on behalf of Havas Media Germany for Israel's Government Advertising Agency.</p>
+  <div class="twrap"><table><thead><tr><th>Site</th><th>Live pages</th><th>Earliest page date</th><th>First filed</th><th>Dated Dec 16 or 18</th><th>How it describes itself</th></tr></thead><tbody>
+  ${S.rows.map(x => `<tr><td><b><a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.n)} ↗</a></b></td><td>${x.live}</td><td>${esc(x.first)}</td><td>${esc(x.filed)}</td><td>${x.last}</td><td>${esc(x.says)}</td></tr>`).join('')}
+  <tr><td><b>Total</b></td><td><b>${S.rows.reduce((a,x)=>a+x.live,0)}</b></td><td></td><td></td><td><b>${S.rows.reduce((a,x)=>a+x.last,0)}</b></td><td></td></tr></tbody></table></div>
+  <div class="alert"><b>About these counts:</b> ${esc(S.note)}</div>`;
 }
 
 /* ---------- payouts ---------- */
@@ -437,7 +455,7 @@ function renderCtxNet(){
   <p class="note">Account names are cut off in the filing, so social posts cannot be split by account.</p>
   <h3>Mark Ginsberg</h3><p>${esc(N.ginsberg)}</p>
   <h3>The “peace” brands and Sparkfire</h3><p>${esc(N.brands)}</p>
-  <div class="alert"><b>Read this first:</b> ${esc(N.note)}</div>`;
+  <div class="alert"><b>Read this first:</b> ${esc(N.note)}</div>${secondNetwork()}`;
 }
 
 /* ---------- global search ---------- */

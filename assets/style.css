@@ -316,3 +316,7 @@ footer .fl{font-family:var(--display);font-size:1.6rem;text-transform:uppercase;
 .sk .badge{position:absolute;right:12px;top:12px}
 .mchart-wrap{margin:6px 0 4px}
 @media(max-width:600px){.mlabels span{font-size:.54rem;letter-spacing:0}}
+
+/* patterns panel */
+.patgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px;margin-bottom:28px}
+.pat p{font-size:.95rem;margin:0 0 10px}

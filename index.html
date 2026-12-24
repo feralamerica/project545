@@ -13,7 +13,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Oswald:wght@400;500;600;700&family=Saira+Condensed:wght@600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/style.css?v=4">
+<link rel="stylesheet" href="assets/style.css?v=5">
 </head>
 <body>
 <header>
@@ -34,7 +34,7 @@
   <a class="tab" href="#dashboard" data-s="dashboard">Start</a>
   <a class="tab hot" href="#payouts" data-s="payouts">The Payouts</a>
   <a class="tab" href="#network" data-s="network">Pipeline</a>
-  <a class="tab" href="#ctxnet" data-s="ctxnet">CTX Network</a>
+  <a class="tab" href="#ctxnet" data-s="ctxnet">Networks</a>
   <a class="tab" href="#cast" data-s="cast">Cast</a>
   <a class="tab" href="#timeline" data-s="timeline">Timeline</a>
   <a class="tab" href="#filings" data-s="filings">Filings</a>
@@ -55,7 +55,7 @@
 
 <section id="filings">
   <h2>Filings Database</h2>
-  <p class="lede">Every document DOJ lists for the nine Project 545 legs, plus the Israel-tagged filings of every other registrant with an Israel-connected principal. Synced daily from the FARA bulk files; each row links to the PDF on efile.fara.gov.</p>
+  <p class="lede">Every document DOJ lists for the ten Project 545 legs, plus the Israel-tagged filings of every other registrant with an Israel-connected principal. Synced daily from the FARA bulk files; each row links to the PDF on efile.fara.gov.</p>
   <div class="filters" id="ffilters"></div>
   <div class="twrap"><table id="ftable"></table></div>
   <button class="more-btn" id="fmore" style="display:none">Show more</button>
@@ -67,12 +67,12 @@
 
 <section id="network">
   <h2>The Pipeline</h2>
-  <p class="lede">Nine registered vehicles, five money routes, one purchasing office. Tap any card to open its full detail: people, flags, comment status, and the documents themselves.</p>
+  <p class="lede">Ten registered vehicles, eight still active, five money routes, one purchasing office. Tap any card to open its full detail: people, flags, comment status, and the documents themselves.</p>
   <div class="tierlabel">The Client</div>
   <div class="tiergrid tg-hubs" id="tierGov"></div>
   <div class="tierlabel">The Purchasing Office &amp; The Pipes</div>
   <div class="tiergrid tg-hubs" id="tierHubs"></div>
-  <div class="tierlabel">The Nine Registered Legs</div>
+  <div class="tierlabel">The Ten Registered Legs</div>
   <div class="tiergrid tg-legs" id="tierLegs"></div>
   <div class="alert"><b>Missing money:</b> roughly $700,000 of the Bridges "Esther Project" influencer order appears in no US filing anywhere, and Bridges' latest supplemental swears six months of zero activity. <a href="#network=leg-bri">See Bridges Partners →</a></div>
   <div id="detail"><h3>Select any card above</h3><p>Details, flags, comment status, and direct FARA document links will appear here. The page address updates as you click, so any view can be shared or cited.</p></div>
@@ -102,7 +102,7 @@
   <div id="flowwrap">
   <h3 style="margin:18px 0 4px">Follow the money</h3>
   <p class="note" style="margin:0 0 10px">Tap any box to open its file. Solid lines are contracted routes; the dashed line is contingent.</p>
-  <svg viewBox="0 0 380 784" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Money flow chart from the State of Israel through buffers to the nine registered agents">
+  <svg viewBox="0 0 380 800" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Money flow chart from the State of Israel through buffers to the ten registered agents">
     <!-- edges -->
     <g stroke-width="2" fill="none">
       <path d="M120 64 V96" stroke="var(--line)"/>
@@ -115,6 +115,7 @@
       <path d="M189 256 V310 H100 V452" stroke="#6f9bea"/>
       <path d="M312 256 V452" stroke="#e4141b"/>
       <path d="M312 256 V300 H374 V724 H368" stroke="#e4141b"/>
+      <path d="M374 724 V768 H100 V756" stroke="#e4141b"/>
       <path d="M282 152 H360 V532 H284" stroke="#c6cedd"/>
       <path d="M282 152 H360 V612 H284" stroke="#c6cedd"/>
       <path d="M282 152 H360 V550 H100 V532" stroke="#c6cedd"/>
@@ -171,7 +172,7 @@
       <rect x="12" y="452" width="176" height="64" rx="10" style="fill:var(--card);stroke:var(--line)"/>
       <text x="100" y="475" text-anchor="middle" class="fl-name">TCG / SKDK</text>
       <text x="100" y="493" text-anchor="middle" class="fl-money">$9.89M order</text>
-      <text x="100" y="508" text-anchor="middle" class="fl-sub">booker blitz</text>
+      <text x="100" y="508" text-anchor="middle" class="fl-sub">ended 5/9/26</text>
     </g>
     <g class="fnode" onclick="flowGo('leg','dav')">
       <rect x="196" y="452" width="172" height="64" rx="10" style="fill:var(--card);stroke:var(--line)"/>
@@ -206,19 +207,25 @@
     <g class="fnode" onclick="flowGo('leg','star')">
       <rect x="196" y="692" width="172" height="64" rx="10" style="fill:var(--card);stroke:#e4141b"/>
       <text x="284" y="715" text-anchor="middle" class="fl-name">Starboard</text>
-      <text x="284" y="733" text-anchor="middle" class="fl-money">$500K pilot</text>
-      <text x="284" y="748" text-anchor="middle" class="fl-sub">LDRS pipe · leg nine</text>
+      <text x="284" y="733" text-anchor="middle" class="fl-money">$500K, not performed</text>
+      <text x="284" y="748" text-anchor="middle" class="fl-sub">ended 10/28/26</text>
+    </g>
+    <g class="fnode" onclick="flowGo('leg','bim')">
+      <rect x="12" y="692" width="176" height="64" rx="10" style="fill:var(--card);stroke:#e4141b"/>
+      <text x="100" y="715" text-anchor="middle" class="fl-name">Bimot Digital</text>
+      <text x="100" y="733" text-anchor="middle" class="fl-money">$250K pilot</text>
+      <text x="100" y="748" text-anchor="middle" class="fl-sub">debate team, LDRS pipe</text>
     </g>
     <!-- legend -->
     <g>
-      <line x1="16" y1="774" x2="34" y2="774" stroke="#6f9bea" stroke-width="2.5"/>
-      <text x="38" y="778" class="fl-sub">via Havas</text>
-      <line x1="106" y1="774" x2="124" y2="774" stroke="#c6cedd" stroke-width="2.5"/>
-      <text x="128" y="778" class="fl-sub">direct ministry</text>
-      <line x1="212" y1="774" x2="230" y2="774" stroke="#e4141b" stroke-width="2.5"/>
-      <text x="234" y="778" class="fl-sub">program pipe</text>
-      <line x1="306" y1="774" x2="324" y2="774" stroke="#6b7688" stroke-width="2.5" stroke-dasharray="5 4"/>
-      <text x="328" y="778" class="fl-sub">contingent</text>
+      <line x1="16" y1="790" x2="34" y2="790" stroke="#6f9bea" stroke-width="2.5"/>
+      <text x="38" y="794" class="fl-sub">via Havas</text>
+      <line x1="106" y1="790" x2="124" y2="790" stroke="#c6cedd" stroke-width="2.5"/>
+      <text x="128" y="794" class="fl-sub">direct ministry</text>
+      <line x1="212" y1="790" x2="230" y2="790" stroke="#e4141b" stroke-width="2.5"/>
+      <text x="234" y="794" class="fl-sub">program pipe</text>
+      <line x1="306" y1="790" x2="324" y2="790" stroke="#6b7688" stroke-width="2.5" stroke-dasharray="5 4"/>
+      <text x="328" y="794" class="fl-sub">contingent</text>
     </g>
   </svg>
 
@@ -254,7 +261,7 @@
 
 <section id="beyond">
   <h2>Beyond 545: Israel's Other Registered Campaigns</h2>
-  <p class="lede">Project 545 is one budget: 545 million shekels, two ministries, nine registered agents. It is not the whole picture. The engagements below are documented from their own FARA filings and are kept deliberately separate from the Project 545 count: different money, different principals, different purposes. Every engagement here is lawful and registered; no wrongdoing is asserted by anyone named. American advocacy organizations are not foreign agents and appear nowhere on this page. The full live list of every registrant DOJ tags with an Israel-connected principal is in <a href="#registrants">Registrants</a>.</p>
+  <p class="lede">Project 545 is one budget: 545 million shekels, two ministries, ten registered agents. It is not the whole picture. The engagements below are documented from their own FARA filings and are kept deliberately separate from the Project 545 count: different money, different principals, different purposes. Every engagement here is lawful and registered; no wrongdoing is asserted by anyone named. American advocacy organizations are not foreign agents and appear nowhere on this page. The full live list of every registrant DOJ tags with an Israel-connected principal is in <a href="#registrants">Registrants</a>.</p>
   <div id="beyondbox"></div>
   <p class="lede">Why this page exists: the cleanliness of the disclosure tracks the audience. Defense committees and bond desks get contracts with visible fees; the general public gets mesh websites and texting personas. Same principal country, different manners for different rooms.</p>
 </section>
@@ -292,6 +299,6 @@
   Independent journalism analyzing public records. Curated as of <span id="asof"></span>; filings synced <span id="asof2"></span>. Share any view: the address updates as you click.<br>
   Tips and corrections: <a href="mailto:localtip@proton.me">localtip@proton.me</a>
 </footer>
-<script src="assets/app.js?v=4"></script>
+<script src="assets/app.js?v=5"></script>
 </body>
 </html>

@@ -1,5 +1,5 @@
 {
- "asof": "November 25, 2026",
+ "asof": "December 24, 2026",
  "docs": [
   {
    "id": "tcg1",
@@ -322,6 +322,104 @@
    "url": "https://efile.fara.gov/docs/7649-Short-Form-20260303-32.pdf",
    "note": "Sworn short form: nationality and citizenship United States; occupation 'subcontractor, consultant'; foreign principal HAVAS Media Network; part-time basis; compensation checked as salary 'not based solely on services rendered to the foreign principal(s),' no amount; residence address on file with DOJ.",
    "tags": "short form ginsberg subcontractor salary havas"
+  },
+  {
+   "id": "bim1",
+   "label": "Bimot Digital, Exhibit A/B and $250,000 agreement (filed 11/20/26)",
+   "url": "https://efile.fara.gov/docs/7802-Exhibit-AB-20261120-2.pdf",
+   "note": "The 'Israeli Debate Team' pilot: 4 to 6 trained Israeli debaters, a 10-day US tour (campuses, public spaces, events), at least 80 short videos, a target of 10 million impressions. Agreement dated November 8, 2026. $151,411 received October 28; $52,001 spent October 28 to November 5. Names Stagwell Inc. as the owner of LDRS Group LLC and says 'the counterparty and payer is LDRS GROUP LLC, not the Ministry.'",
+   "tags": "bimot debate team debaters campus ldrs stagwell penn 250k"
+  },
+  {
+   "id": "bim2",
+   "label": "Bimot Digital, Registration Statement (filed 11/20/26)",
+   "url": "https://efile.fara.gov/docs/7802-Registration-Statement-20261120-1.pdf",
+   "note": "Tel Aviv company formed in 2015. Ownership: Golan Rise 70%, Ehud and Yoel Peer 30% combined. No informational materials disseminated before registration, per the filing.",
+   "tags": "bimot golan rise registration ownership"
+  },
+  {
+   "id": "star4",
+   "label": "Starboard, Amendment ending the engagement (filed 11/12/26)",
+   "url": "https://efile.fara.gov/docs/7788-Amendment-20261112-2.pdf",
+   "note": "Says the parties 'did not reach a final understanding on the scope of work,' that no covered activity was performed, and that the registration is being terminated effective October 28, 2026, the day it was filed.",
+   "tags": "starboard olympic amendment terminated ldrs walked back"
+  },
+  {
+   "id": "tcg4",
+   "label": "TCG, Supplemental Statement for the six months ending 9/30/26 (filed 11/20/26)",
+   "url": "https://efile.fara.gov/docs/7553-Supplemental-Statement-20261120-3.pdf",
+   "note": "The first leg closes: representation of LAPAM through Havas Media Group USA ended May 9, 2026. $85,000 in from Havas Media Germany on May 8; $85,000 out to HarrisX for 'Polling Research' on May 7. Nine short-form registrants ended the same day.",
+   "tags": "tcg supplemental harrisx polling terminated skdk stagwell"
+  },
+  {
+   "id": "piro4",
+   "label": "Piro, Informational Materials: first GazaBrief filing (filed 11/11/26)",
+   "url": "https://efile.fara.gov/docs/7732-Informational-Materials-20261111-77.pdf",
+   "note": "GazaBrief pages dated November 10, 2026, filed as images. The third Piro site after the Hanover Institute for Public Policy and IsraelFact.",
+   "tags": "gazabrief piro hanover israelfact"
+  },
+  {
+   "id": "piro5",
+   "label": "Piro, Informational Materials: 1factaday ad set (filed 12/8/26)",
+   "url": "https://efile.fara.gov/docs/7732-Informational-Materials-20261208-86.pdf",
+   "note": "Final ad creative 'as delivered for placement': seven themes (Diversity, Peace, Mosques, Shared History, Jewish Heritage, Rights and Equality, Radicalization), each in 15 and 30 second cuts, laid out across 105 placements on YouTube, Instagram, TikTok and X. The videos themselves are 'filed separately on physical media.' The same PDF carries 40 GazaBrief briefs.",
+   "tags": "1factaday ads youtube tiktok instagram x piro gazabrief"
+  },
+  {
+   "id": "piro6",
+   "label": "Piro, Informational Materials: Hanover Institute batch (filed 12/8/26)",
+   "url": "https://efile.fara.gov/docs/7732-Informational-Materials-20261208-87.pdf",
+   "note": "713 pages of Hanover Institute reports, including pieces on AIPAC money, Hamas and genocide law, and the types of Zionism.",
+   "tags": "hanover institute piro aipac zionism"
+  },
+  {
+   "id": "ctx111",
+   "label": "Clock Tower X, Stand Together for Truth site (stamped 12/2/26)",
+   "url": "https://efile.fara.gov/docs/7649-Informational-Materials-20261203-111.pdf",
+   "note": "The site's legal page and state pages, filed as informational material. The legal text calls Stand Together for Truth 'an independent community effort' directly below the label saying it is distributed by Clock Tower X on behalf of the State of Israel. Cites a Stratus Intelligence survey in three Michigan media markets, November 10 to 14, 2026.",
+   "tags": "stand together for truth michigan iowa stratus volunteer sms"
+  },
+  {
+   "id": "ctx120",
+   "label": "Clock Tower X, content and published-socials report (filed 12/11/26)",
+   "url": "https://efile.fara.gov/docs/7649-Informational-Materials-20261211-120.pdf",
+   "note": "580 pages. Daily social reports for November 30 to December 10, plus a combined report counting 88 posts. Refiled in growing form as documents 121 to 124.",
+   "tags": "clock tower socials december refiled"
+  },
+  {
+   "id": "ctx126",
+   "label": "Clock Tower X, latest content filing (filed 12/21/26)",
+   "url": "https://efile.fara.gov/docs/7649-Informational-Materials-20261221-126.pdf",
+   "note": "Eleven articles and 15 social posts (December 18 to 21). Leads with PaxPoint's 'Israel Turns a New Diplomatic Page With Eisenkot.'",
+   "tags": "eisenkot paxpoint december 21"
+  },
+  {
+   "id": "ctxdvd",
+   "label": "Clock Tower X, DVD notice (stamped 1/29/26, one of four)",
+   "url": "https://efile.fara.gov/docs/7649-Informational-Materials-20260129-114.pdf",
+   "note": "A one-page notice that informational materials were filed on DVD and can be viewed at the FARA public office in Washington. Matching notices carry stamps of September 1, September 30 and October 30, 2026 (documents 115 to 117). All four first appeared in DOJ's bulk data on December 18, 2026.",
+   "tags": "dvd physical media notice january"
+  },
+  {
+   "id": "plus2",
+   "label": "PLUS Communications, Supplemental Statement for the six months ending 10/31/26 (filed 11/30/26)",
+   "url": "https://efile.fara.gov/docs/7107-Supplemental-Statement-20261130-8.pdf",
+   "note": "Ministry of Finance of the State of Israel: $1,360,627.34 received, $1,385,452.50 paid out to subcontractors and counsel. Maslansky + Partners $650,000, FleishmanHillard $620,462.50, Mercury Public Affairs $114,165.",
+   "tags": "plus finance ministry fleishmanhillard maslansky mercury bonds"
+  },
+  {
+   "id": "weber2",
+   "label": "Weber Shandwick (IPG DXTRA), Supplemental Statement for the six months ending 10/31/26 (filed 11/24/26)",
+   "url": "https://efile.fara.gov/docs/7394-Supplemental-Statement-20261124-5.pdf",
+   "note": "Ministry of Finance of the State of Israel: $784,072.89 received in seven payments of 'consulting fees' for investor relations on international debt offerings.",
+   "tags": "weber shandwick finance ministry bonds investor"
+  },
+  {
+   "id": "stark2",
+   "label": "GlobalPoint, Exhibit B with the renewed Stark Aerospace / IAI contract (filed 9/18/26)",
+   "url": "https://efile.fara.gov/docs/7518-Exhibit-AB-20260918-1.pdf",
+   "note": "$180,000 fixed fee for May 1 to October 31, 2026, plus up to $100,000 in expenses. GlobalPoint's signature is dated August 26, almost four months into the term. The same PDF contains an unrelated new client for Sudan.",
+   "tags": "globalpoint stark iai renewal 180000"
   }
  ],
  "legs": [
@@ -331,17 +429,20 @@
    "fara": "7553",
    "who": "SKDKnickerbocker affiliate; signer Katherine Reynolds",
    "route": "Havas USA (papered on Frankfurt letterhead)",
-   "money": "$9.89M retroactive work order incl. $3.7M ad buys",
+   "money": "$9.89M retroactive work order incl. $3.7M ad buys; ended 5/9/26",
    "facts": [
     "Contract Feb 18, 2025: the pipeline's first leg",
     "Pre-registration booker blitz: NBC, CNN, CBS, Fox, MSNBC et al. (flag)",
     "$9,892,336.58 papered 4/27/26, filed 7/2/26 (flag)",
-    "$1,545,000/month Sept-Dec 2025: twin to Clock Tower's rate"
+    "$1,545,000/month Sept-Dec 2025: twin to Clock Tower's rate",
+    "NEW 11/20/26: supplemental says the representation ended May 9, 2026; nine short-form registrants ended the same day",
+    "NEW 11/20/26: final entries are $85,000 to HarrisX for 'Polling Research' (May 7) and $85,000 in from Havas Media Germany (May 8)"
    ],
    "docs": [
     "tcg1",
     "tcg2",
-    "tcg3"
+    "tcg3",
+    "tcg4"
    ],
    "comment": "Questions sent; deadline passed without response (as of 7/28)"
   },
@@ -383,7 +484,12 @@
     "NEW 11/20/26: Order terms read from the 6/7/26 Exhibit AB: Havas order dated 2/6/26, “Digital Advertising” $4.5M a month Apr-Oct 2026 ($31.5M); 9/24/26 order adds Nov-Dec ($9M). The $40.5M of ad orders (nine months at $4.5M) sits on top of the $9M launch pool from the Dec 2025 amendment, so instruments total $49.5M; $40.5M has been received through 9/30/26",
     "NEW 11/20/26: Content network mapped: nine Clock Tower X-run sites plus third-party placements; 1,431 items reported for Apr-Sep 2026 (630 website, 21 outlet, 780 social). See the Network tab",
     "NEW 11/21/26: Mark Ginsberg is named as author on 919 of 1,121 live posts across the nine sites (about 2.19M words; earliest Oct 29, 2025, before his 2/1/26 listed start), about 11,800 words a day since July 2026; in the filed copies his name appears only from Sep 2026 (62 of 483 articles). Timing of the attribution and how the posts were drafted are unresolved",
-    "NEW 11/20/26: Social posts labeled “Engagement Question (Sparkfire)” appear in published-socials reports from Sep 4, 2026"
+    "NEW 11/20/26: Social posts labeled “Engagement Question (Sparkfire)” appear in published-socials reports from Sep 4, 2026",
+    "NEW 12/24/26: 1,226 live posts on the nine sites, 1,024 naming Mark Ginsberg (about 2.59M words). Every one of the 104 posts dated since midday Nov 21 carries his name",
+    "NEW 12/11/26: social posts from Nov 30 onward first appear in a filing stamped Dec 11; FARA sets a 48-hour filing window. Document 118 is missing from DOJ's bulk data, so an earlier copy may exist (flag)",
+    "NEW 12/2/26: Stand Together for Truth site filed, with Michigan and Iowa pages. Its legal text calls it 'an independent community effort' next to the State of Israel label",
+    "NEW 12/18/26: four notices for materials filed on DVD surfaced in DOJ data, stamped Jan 29, Sep 1, Sep 30 and Oct 30, 2026; the contents are viewable only at DOJ's Washington office",
+    "The monthly ad orders on file run through December 31, 2026. No order for 2027 is on the docket as of Dec 24"
    ],
    "docs": [
     "ctx1",
@@ -402,7 +508,11 @@
     "ctxnovdec",
     "ctxam3",
     "ctxam4",
-    "ctxsupp2"
+    "ctxsupp2",
+    "ctx111",
+    "ctx120",
+    "ctx126",
+    "ctxdvd"
    ],
    "comment": "Questions sent; July 22 deadline passed without response"
   },
@@ -479,13 +589,19 @@
     "Markets AI-discoverability 'Narrative Operating System'",
     "Registered before acting (compliant)",
     "NEW 10/27/26: two more Havas orders, $240K and $200K; references a July 20 work order not on the docket",
-    "Twelve short-form registrants as of 10/19/26"
+    "Twelve short-form registrants as of 10/19/26",
+    "NEW 12/24/26: Piro material runs on three websites: Hanover Institute for Public Policy (327 live reports), IsraelFact (281 records) and GazaBrief (131 briefs). Every page I pulled carries the FARA label",
+    "NEW 12/8/26: '1factaday' ad set filed: seven themes, 15 and 30 second cuts, 105 placements across YouTube, Instagram, TikTok and X",
+    "The $200K order covers three to five 15-second videos and excludes media buying; the filings do not say which order paid for the 1factaday set or its placement"
    ],
    "docs": [
     "piro",
     "piro2",
     "piro3",
-    "piroam"
+    "piroam",
+    "piro4",
+    "piro5",
+    "piro6"
    ],
    "comment": "Comment request pending"
   },
@@ -517,20 +633,43 @@
    "fara": "7788",
    "who": "Ryan Patrick Coyne, CEO and sole owner (Arlington, VA); Will Ambruzs COO; Michael Reid CFO",
    "route": "L.D.R.S. Group LLC (New York) 'on behalf of the State of Israel'",
-   "money": "$500,000, 120-day 'multichannel persuasion pilot'",
+   "money": "$500,000 pilot, never performed; ended 10/28/26",
    "facts": [
     "Contract 10/13/26 signed by LDRS CFO Udi Mendelovits; registered 10/28/26, fifteen days later (flag)",
     "Deliverable: 'Cost-Per-Converted-Voice (CPCV) assessments'; polling-measured persuasion; no paid influencers",
     "Every contract page is footered 'Starboard x Havas Frankfurt' though the counterparty is LDRS in New York (flag)",
     "$7,000 from Coyne to Bernie Moreno for Senate on 10/2/26, disclosed (lawful)",
-    "Second operator on the L.D.R.S. pipe, after Davis Media"
+    "Second registrant to name the L.D.R.S. pipe, after Davis Media",
+    "NEW 11/12/26: amendment says the parties 'did not reach a final understanding on the scope of work,' no work was performed, and the registration ends as of October 28, 2026, the day it was filed"
    ],
    "docs": [
     "star1",
     "star2",
-    "star3"
+    "star3",
+    "star4"
    ],
-   "comment": "Comment request not yet sent (added by the November 2026 data sync; pending review)"
+   "comment": "Comment request not yet sent. The November 12 amendment is the company's own account and is linked here."
+  },
+  {
+   "id": "bim",
+   "n": "Bimot Digital",
+   "fara": "7802",
+   "who": "Golan Rise, CEO and 70% owner (Tel Aviv); Ehud and Yoel Peer 30% combined",
+   "route": "L.D.R.S. Group LLC (New York) 'on behalf of the State of Israel'",
+   "money": "$250,000 pilot; $151,411 received, $52,001 spent before registration",
+   "facts": [
+    "'Israeli Debate Team' pilot: 4 to 6 trained debaters filmed with members of the public 'approached at random' in the United States",
+    "Deliverables: at least 80 short videos, a target of 10 million impressions, 8 to 12 weeks of paid distribution",
+    "Paid October 28; agreement dated November 8; production crew and security paid November 5; registered November 20 (flag)",
+    "The filing answers No to any registrable activity before registration",
+    "Exhibit A says Stagwell Inc. owns LDRS Group LLC, and answers No on every foreign government tie while naming LDRS as acting 'on behalf of the State of Israel' (flag)",
+    "Contract: 'the counterparty and payer is LDRS GROUP LLC, not the Ministry'"
+   ],
+   "docs": [
+    "bim1",
+    "bim2"
+   ],
+   "comment": "No comment exchange logged on this site yet."
   }
  ],
  "hubs": [
@@ -538,7 +677,7 @@
    "id": "mfa",
    "n": "GOVERNMENT OF ISRAEL · MFA",
    "sub": "Project 545 · 545M shekels (~$145M) · Dec 2024",
-   "detail": "The client. Budget approved December 2024. Eran Shayovich, strategic communications chief, runs the program (named on Piro's filing; reported architect). Oren Marmorstein, ministry spokesperson, supervised the first engagement (TCG, Feb 2025). Foreign Minister Gideon Sa'ar is named on Sniper's 2026 filing, the only minister-level name in the pipeline.",
+   "detail": "The client. Budget approved December 2024. Eran Shayovich, strategic communications chief, runs the program (named on Piro's filing; reported architect). Oren Marmorstein, ministry spokesperson, supervised the first engagement (TCG, Feb 2025). Gideon Sa'ar, then foreign minister, is named on Sniper's 2026 filing, the only minister-level name in the pipeline. UPDATE: a new Israeli government took office December 10, 2026, with Gadi Eisenkot as prime minister and Yair Lapid as foreign minister (The Jerusalem Post).",
    "docs": [
     "piro",
     "tcg1",
@@ -582,11 +721,13 @@
   {
    "id": "ldrs",
    "n": "L.D.R.S GROUP · Tel Aviv",
-   "sub": "The second pipe · now two operators",
-   "detail": "Named on Davis Media's short form as the channel for the Government of Israel: a funding route that bypasses the Havas hub entirely. Ownership and role unexamined; Israeli registry pull pending. UPDATE: On October 13, 2026, LDRS Group LLC, One World Trade Center, New York, CFO Udi Mendelovits, contracted Starboard (Olympic Media LLC, Ryan Coyne) for a $500,000 persuasion pilot 'on behalf of the State of Israel,' filed as FARA #7788. The contract pages are footered 'Starboard x Havas Frankfurt.' The US entity's relationship to L.D.R.S Group LTD of Tel Aviv is unexamined.",
+   "sub": "The second pipe · Bimot in, Starboard out",
+   "detail": "Named on Davis Media's short form as the channel for the Government of Israel: a funding route that bypasses the Havas hub entirely. Ownership and role unexamined; Israeli registry pull pending. UPDATE: On October 13, 2026, LDRS Group LLC, One World Trade Center, New York, CFO Udi Mendelovits, contracted Starboard (Olympic Media LLC, Ryan Coyne) for a $500,000 persuasion pilot 'on behalf of the State of Israel,' filed as FARA #7788. The contract pages are footered 'Starboard x Havas Frankfurt.' The US entity's relationship to L.D.R.S Group LTD of Tel Aviv is unexamined. UPDATE: Starboard's November 12 amendment says that deal never went forward. On November 20, Bimot Digital Ltd. of Tel Aviv registered (#7802) with the same LDRS Group LLC as payer for a $250,000 'Israeli Debate Team' pilot. Bimot's Exhibit A names Stagwell Inc. as the owner of LDRS Group LLC; Starboard's exhibit had answered the same ownership question 'N/A.'",
    "docs": [
     "dav",
-    "star2"
+    "star2",
+    "star4",
+    "bim1"
    ]
   }
  ],
@@ -1047,6 +1188,15 @@
    ]
   },
   {
+   "date": "Oct 28 2026",
+   "cat": "money",
+   "title": "Same day: LDRS pays Bimot $151,411",
+   "detail": "The first payment for the 'Israeli Debate Team' lands the day Starboard registers. The written agreement is dated November 8.",
+   "docs": [
+    "bim1"
+   ]
+  },
+  {
    "date": "Oct 30 2026",
    "cat": "money",
    "title": "Clock Tower: $25.5M in, $18.4M out",
@@ -1071,6 +1221,90 @@
    "detail": "Clock Tower's order, originally ending October 31, now runs through December 31.",
    "docs": [
     "ctxnovdec"
+   ]
+  },
+  {
+   "era": "NOV 2026 ON · AFTER THE MIDTERMS"
+  },
+  {
+   "date": "Nov 10 2026",
+   "cat": "reg",
+   "title": "GazaBrief goes live, Piro's third site",
+   "detail": "The first GazaBrief pages are dated November 10 and filed November 11. Across Piro's sites, no live page carries a date between September 30 and November 8. The $240,000 continuation order is dated October 19. The filings do not explain the pause.",
+   "docs": [
+    "piro4",
+    "piro2"
+   ]
+  },
+  {
+   "date": "Nov 12 2026",
+   "cat": "reg",
+   "title": "Starboard backs out",
+   "detail": "The $500,000 persuasion pilot 'did not move forward.' Registration ended as of October 28, the day it was filed.",
+   "docs": [
+    "star4"
+   ]
+  },
+  {
+   "date": "Nov 20 2026",
+   "cat": "reg",
+   "title": "Bimot Digital registers (#7802)",
+   "detail": "Tenth Project 545 registrant. A $250,000 pilot to film trained Israeli debaters with Americans on campuses and in public spaces.",
+   "docs": [
+    "bim1",
+    "bim2"
+   ]
+  },
+  {
+   "date": "Nov 20 2026",
+   "cat": "reg",
+   "title": "The first leg closes: TCG",
+   "detail": "TCG reports its LAPAM work ended May 9, 2026. The last money out was $85,000 to HarrisX for polling.",
+   "docs": [
+    "tcg4"
+   ]
+  },
+  {
+   "date": "Dec 2 2026",
+   "cat": "reg",
+   "title": "Stand Together for Truth is filed, with a Michigan page",
+   "detail": "Clock Tower X files the volunteer site and its state pages. Iowa came first; Michigan follows, citing a November survey in three Michigan media markets.",
+   "docs": [
+    "ctx111"
+   ]
+  },
+  {
+   "date": "Dec 8 2026",
+   "cat": "reg",
+   "title": "Piro files a 105-placement ad set",
+   "detail": "The '1factaday' videos: seven themes for YouTube, Instagram, TikTok and X.",
+   "docs": [
+    "piro5"
+   ]
+  },
+  {
+   "date": "Dec 10 2026",
+   "cat": "press",
+   "title": "Israel changes government",
+   "detail": "Gadi Eisenkot is sworn in as prime minister and Yair Lapid becomes foreign minister, per The Jerusalem Post. The Foreign Ministry is the client behind Project 545. No filing yet shows a change to the campaign.",
+   "docs": []
+  },
+  {
+   "date": "Dec 11 2026",
+   "cat": "flag",
+   "title": "December's posts reach DOJ in one batch",
+   "detail": "Social reports covering November 30 onward first appear in a December 11 filing, then again in four larger refilings through December 15. FARA calls for filing within 48 hours. Document 118 is missing from DOJ's bulk data, so an earlier copy may exist.",
+   "docs": [
+    "ctx120"
+   ]
+  },
+  {
+   "date": "Dec 21 2026",
+   "cat": "reg",
+   "title": "The latest filing welcomes the new government",
+   "detail": "Clock Tower X's document 126 leads with 'Israel Turns a New Diplomatic Page With Eisenkot.'",
+   "docs": [
+    "ctx126"
    ]
   }
  ],
@@ -1116,6 +1350,13 @@
    "amount": "$9,892,336.58",
    "basis": "sworn order",
    "doc": "tcg3"
+  },
+  {
+   "registrant": "Targeted Communications Global (7553)",
+   "instrument": "Received, six months ending 9/30/26 (passed to HarrisX for polling)",
+   "amount": "$85,000.00",
+   "basis": "sworn receipts",
+   "doc": "tcg4"
   },
   {
    "registrant": "Show Faith by Works (7653)",
@@ -1168,10 +1409,31 @@
   },
   {
    "registrant": "Starboard / Olympic Media (7788)",
-   "instrument": "120-day persuasion pilot via LDRS Group LLC",
+   "instrument": "120-day persuasion pilot via LDRS Group LLC (never performed; ended 10/28/26)",
    "amount": "$500,000.00",
+   "basis": "contract, not performed",
+   "doc": "star4"
+  },
+  {
+   "registrant": "Bimot Digital (7802)",
+   "instrument": "'Israeli Debate Team' pilot via LDRS Group LLC",
+   "amount": "$250,000.00",
    "basis": "sworn order",
-   "doc": "star2"
+   "doc": "bim1"
+  },
+  {
+   "registrant": "Bimot Digital (7802)",
+   "instrument": "Received from LDRS Group LLC, 10/28/26",
+   "amount": "$151,411.00",
+   "basis": "sworn receipts",
+   "doc": "bim1"
+  },
+  {
+   "registrant": "Bimot Digital (7802)",
+   "instrument": "Spent 10/28 to 11/5/26, before registration",
+   "amount": "$52,001.00",
+   "basis": "sworn disbursements",
+   "doc": "bim1"
   },
   {
    "registrant": "Genesis 21 (7631)",
@@ -1342,25 +1604,36 @@
   {
    "name": "Ryan Patrick Coyne",
    "role": "CEO and owner, Olympic Media LLC dba Starboard",
-   "bio": "Sole owner of the ninth registered leg, per his own registration. Arlington, Virginia; born 1987; company formed through LegalZoom in January 2017. Contracted October 13, 2026 by LDRS Group LLC for a $500,000, 120-day persuasion pilot measured by polling and 'Cost-Per-Converted-Voice,' and swears he will personally handle audience construction, content distribution and measurement. Disclosed a $7,000 contribution to Bernie Moreno for Senate eleven days before signing; lawful with disclosure. Registered fifteen days after the contract. Comment request pending.",
+   "bio": "Sole owner of the ninth registered leg, per his own registration. Arlington, Virginia; born 1987; company formed through LegalZoom in January 2017. Contracted October 13, 2026 by LDRS Group LLC for a $500,000, 120-day persuasion pilot measured by polling and 'Cost-Per-Converted-Voice,' and swears he will personally handle audience construction, content distribution and measurement. Disclosed a $7,000 contribution to Bernie Moreno for Senate eleven days before signing; lawful with disclosure. Registered fifteen days after the contract. Comment request pending. UPDATE: Starboard's November 12 amendment says the engagement did not go forward and no work was performed.",
    "docs": [
     "star1",
     "star2",
-    "star3"
+    "star3",
+    "star4"
    ]
   },
   {
    "name": "Udi Mendelovits",
    "role": "CFO, LDRS Group LLC (New York)",
-   "bio": "Signs the Starboard contract for LDRS Group LLC, One World Trade Center, as the party acting 'on behalf of the State of Israel.' The first named officer of the second pipe to surface in a US filing. The relationship between LDRS Group LLC of New York and L.D.R.S Group LTD of Tel Aviv, named on Davis Media's 2025 short form, is unexamined. Professional record only; no conduct asserted.",
+   "bio": "Signs the Starboard contract for LDRS Group LLC, One World Trade Center, as the party acting 'on behalf of the State of Israel.' The first named officer of the second pipe to surface in a US filing. The relationship between LDRS Group LLC of New York and L.D.R.S Group LTD of Tel Aviv, named on Davis Media's 2025 short form, is unexamined. Professional record only; no conduct asserted. The Bimot agreement of November 8, 2026 is signed for LDRS by 'Ehud Mandelovitz,' CFO.",
    "docs": [
-    "star2"
+    "star2",
+    "bim1"
+   ]
+  },
+  {
+   "name": "Golan Rise",
+   "role": "CEO and 70% owner, Bimot Digital Ltd. (Tel Aviv)",
+   "bio": "Signs the registration for the 'Israeli Debate Team' pilot (typed 'Golan Rize' in the signature block). Bimot was formed in 2015 and lists its business as advertising, marketing and content creation. Professional record only; no conduct asserted.",
+   "docs": [
+    "bim1",
+    "bim2"
    ]
   },
   {
    "name": "Mark Ginsberg",
    "role": "Subcontractor (Havas-linked), start date 02/01/2026; short form filed 03/03/2026",
-   "bio": "Listed in the May 18, 2026 supplemental as a subcontractor with details on file with DOJ. Today 919 of 1,121 posts on the nine Clock Tower X sites name him as author (about 2.19 million words, averaging 2,379 words a post), the earliest dated Oct 29, 2025. Since July 2026 that is roughly 11,800 words a day, every day of the week. In the filed copies his name appears on 62 of 483 distinct articles, all from September 2026 onward. No filing itemizes his pay. He filed his own short form on March 3, 2026, about a month after the listed start date, swearing that he is a United States national and citizen, that his occupation is 'subcontractor, consultant,' that his services are part time, and that his compensation is a salary 'not based solely on services rendered to the foreign principal(s),' with no amount and no payer named. The services he describes are 'strategic communications, planning, and media services'; the form does not mention writing articles.",
+   "bio": "Listed in the May 18, 2026 supplemental as a subcontractor with details on file with DOJ. As of Dec 24, 2026, 1,024 of 1,226 posts on the nine Clock Tower X sites name him as author (about 2.59 million words), the earliest dated Oct 29, 2025. All 104 posts dated since midday Nov 21 carry his name: about 400,000 words in 33 days, roughly 12,100 a day. In the filed copies his name appears on 62 of 483 distinct articles filed through Nov 19, all from September 2026 onward. No filing itemizes his pay. He filed his own short form on March 3, 2026, about a month after the listed start date, swearing that he is a United States national and citizen, that his occupation is 'subcontractor, consultant,' that his services are part time, and that his compensation is a salary 'not based solely on services rendered to the foreign principal(s),' with no amount and no payer named. The services he describes are 'strategic communications, planning, and media services'; the form does not mention writing articles.",
    "docs": [
     "ctxsfg",
     "ctx4",
@@ -1378,6 +1651,26 @@
   }
  ],
  "updates": [
+  {
+   "date": "Dec 24, 2026",
+   "text": "Correction: this site listed Starboard (#7788) as an active leg with a $500,000 order. Starboard's November 12 amendment says the deal never went forward and ends the registration as of October 28. The order is out of the sworn-orders total and the entry is marked ended."
+  },
+  {
+   "date": "Dec 24, 2026",
+   "text": "Bimot Digital (#7802) added as the tenth Project 545 registrant: a $250,000 'Israeli Debate Team' pilot paid by LDRS Group LLC. TCG (#7553) marked ended as of May 9, 2026, per its November 20 supplemental. That leaves eight active legs of ten registered."
+  },
+  {
+   "date": "Dec 24, 2026",
+   "text": "Clock Tower X filings 109 to 126 reviewed: about 60 distinct article titles, new social reports through December 21, the Stand Together for Truth site, and four DVD notices. Live counts refreshed: 1,226 posts on nine sites, 1,024 naming Mark Ginsberg."
+  },
+  {
+   "date": "Dec 24, 2026",
+   "text": "Piro's three websites (Hanover Institute for Public Policy, IsraelFact, GazaBrief) and its 1factaday ad set added to the Networks tab. The first two have been on the docket since August."
+  },
+  {
+   "date": "Dec 24, 2026",
+   "text": "Beyond 545: new six-month totals for PLUS Communications and Weber Shandwick (Ministry of Finance), and the renewed GlobalPoint contract for Stark Aerospace / IAI. New patterns panel on the Start page."
+  },
   {
    "date": "Nov 25, 2026",
    "text": "Two new Informational Materials filings dated Nov 23, 2026 (docs 107 and 108). Doc 107 is a Published Socials Report covering Nov 20 to Nov 23: 10 posts in three image sets across TikTok, Instagram, Facebook and a website, including a new brand, Stand Together for Truth (standtogetherfortruth.com, TikTok handle standtogether4truth). Doc 108 files six full articles: FactSignal (2), Allyvia, Innovascope, Cognitura and PaxPoint. Four of the filed copies carry Mark Ginsberg's byline. The CTX Network totals on this site are still from the Nov 21 scan and do not yet count these newer posts."
@@ -1452,19 +1745,19 @@
    "fara": "7518",
    "n": "GlobalPoint International, for Stark Aerospace / IAI",
    "role": "The defense track",
-   "text": "A Virginia firm registered to build the relationship of Israel Aerospace Industries, via its Mississippi subsidiary Stark Aerospace, with \"the Trump-Vance Administration, Congress and across the US government,\" at $45,000 a month plus a $100,000 expense pool, with a named-agency target list including the Missile Defense Agency and a provision for op-eds under \"influential third-party voices.\" The filing's appendix describes IAI as a state owned enterprise of the Government of Israel. Responded on the record August 5, 2026: confirms the engagement, frames its registration as elected \"out of an abundance of caution,\" and declines per firm policy to discuss specifics. New Stark exhibit filed September 18, 2026 (not yet read)."
+   "text": "A Virginia firm registered to build the relationship of Israel Aerospace Industries, via its Mississippi subsidiary Stark Aerospace, with \"the Trump-Vance Administration, Congress and across the US government,\" at $45,000 a month plus a $100,000 expense pool, with a named-agency target list including the Missile Defense Agency and a provision for op-eds under \"influential third-party voices.\" The filing's appendix describes IAI as a state owned enterprise of the Government of Israel. Responded on the record August 5, 2026: confirms the engagement, frames its registration as elected \"out of an abundance of caution,\" and declines per firm policy to discuss specifics. UPDATE: the renewed Stark contract, filed September 18, 2026, sets a fixed $180,000 for May through October 2026 plus up to $100,000 in expenses. That works out to $30,000 a month*, down from $45,000."
   },
   {
    "fara": "7107",
    "n": "PLUS Communications, for the Ministry of Finance",
    "role": "The credit desk",
-   "text": "Published rates and political activity marked yes; investor-relations work around Israel's debt offerings. The audience is bond markets: the campaign to keep the borrowing cheap. Comment deadline August 7, 2026 passed; silence documented."
+   "text": "Published rates and political activity marked yes; investor-relations work around Israel's debt offerings. The audience is bond markets: the campaign to keep the borrowing cheap. Comment deadline August 7, 2026 passed; silence documented. UPDATE: the supplemental filed November 30, 2026 (six months ending October 31) shows $1,360,627.34 received from the Ministry of Finance and $1,385,452.50 paid out, mostly to three firms: Maslansky + Partners ($650,000), FleishmanHillard ($620,462.50) and Mercury Public Affairs ($114,165)."
   },
   {
    "fara": "7394",
    "n": "Weber Shandwick (IPG DXTRA), for the Ministry of Finance",
    "role": "The credit desk, part two",
-   "text": "An Interpublic Group agency handling investor relations around Israel's debt offerings, rates sealed, political activity marked no, with an accompanying media buy. The same senior deputy accountant general appears across both Finance files. New supplemental filed September 29, 2026 (not yet read)."
+   "text": "An Interpublic Group agency handling investor relations around Israel's debt offerings, rates sealed, political activity marked no, with an accompanying media buy. The same senior deputy accountant general appears across both Finance files. UPDATE: the supplemental filed November 24, 2026 (six months ending October 31) shows $784,072.89 received from the Ministry in seven payments. A September 29 supplemental has not been read yet."
   },
   {
    "fara": "6170",
@@ -1492,6 +1785,12 @@
   }
  ],
  "articles": [
+  {
+   "t": "Israeli Debate Team: Coming to a Street Near You",
+   "role": "Bimot Digital and LDRS",
+   "p": "The $250,000 pilot to train Israeli debaters, film them with Americans on campuses and in public, and push the clips on social media.",
+   "url": "https://feralamerica.substack.com/p/israeli-debate-team-coming-to-a-street"
+  },
   {
    "t": "Project 545: How Trump's Campaign Manager Ended Up Working for Israel",
    "role": "The series opener",
@@ -1530,8 +1829,8 @@
   }
  ],
  "ctx_network": {
-  "asof": "Nov 21, 2026",
-  "note": "“Reported items” are the entries Clock Tower X listed in Item 12 of its Oct 30, 2026 supplemental (Apr 6 to Sep 30, 2026), read by OCR from a scanned PDF (about ±2%); website items include landing, About and category pages. “Live posts” are every post published on each site's WordPress feed as of Nov 21, 2026, with the author named on the page today. “Filed pages” are distinct article titles found in 269 informational-materials PDFs (Oct 2025 to Nov 19, 2026; machine-read, duplicates merged by title, plus three filings read by hand); roughly one byline in nine is missed. Live authorship shows who a page names now, not what it said on the day it was filed. Treat the figures as pointers to the documents. Totals reflect the Nov 21, 2026 scan. The Nov 23 filing (doc 108) adds six articles, four with a Ginsberg byline, not yet counted here.",
+  "asof": "Dec 24, 2026",
+  "note": "“Reported items” are the entries Clock Tower X listed in Item 12 of its Oct 30, 2026 supplemental (Apr 6 to Sep 30, 2026), read by OCR from a scanned PDF (about ±2%); website items include landing, About and category pages. “Live posts” are every post published on each site's WordPress feed as of Dec 24, 2026, with the author named on the page today. “Filed pages” are distinct article titles found in 269 informational-materials PDFs (Oct 2025 to Nov 19, 2026; machine-read, duplicates merged by title, plus three filings read by hand); roughly one byline in nine is missed. Live authorship shows who a page names now, not what it said on the day it was filed. Treat the figures as pointers to the documents. Live counts are from Dec 24, 2026. Filed-page counts stop at Nov 19, 2026; filings 108 to 126 are not counted here.",
   "sites": [
    {
     "n": "FactSignal",
@@ -1541,8 +1840,8 @@
     "filed": 69,
     "ginsberg": 8,
     "first": "Dec 2025",
-    "live": 255,
-    "live_g": 255,
+    "live": 281,
+    "live_g": 281,
     "live_g_first": "Dec 2025"
    },
    {
@@ -1553,8 +1852,8 @@
     "filed": 93,
     "ginsberg": 8,
     "first": "Oct 2025",
-    "live": 179,
-    "live_g": 68,
+    "live": 193,
+    "live_g": 82,
     "live_g_first": "Jun 2026"
    },
    {
@@ -1565,8 +1864,8 @@
     "filed": 77,
     "ginsberg": 2,
     "first": "Nov 2025",
-    "live": 170,
-    "live_g": 170,
+    "live": 186,
+    "live_g": 186,
     "live_g_first": "Oct 2025"
    },
    {
@@ -1577,8 +1876,8 @@
     "filed": 56,
     "ginsberg": 1,
     "first": "Dec 2025",
-    "live": 156,
-    "live_g": 88,
+    "live": 168,
+    "live_g": 100,
     "live_g_first": "Feb 2026"
    },
    {
@@ -1589,8 +1888,8 @@
     "filed": 40,
     "ginsberg": 16,
     "first": "Nov 2025",
-    "live": 146,
-    "live_g": 146,
+    "live": 154,
+    "live_g": 154,
     "live_g_first": "Nov 2025"
    },
    {
@@ -1601,8 +1900,8 @@
     "filed": 35,
     "ginsberg": 6,
     "first": "Nov 2025",
-    "live": 86,
-    "live_g": 63,
+    "live": 93,
+    "live_g": 70,
     "live_g_first": "Jan 2026"
    },
    {
@@ -1613,8 +1912,8 @@
     "filed": 25,
     "ginsberg": 6,
     "first": "Jan 2026",
-    "live": 47,
-    "live_g": 47,
+    "live": 57,
+    "live_g": 57,
     "live_g_first": "Jan 2026"
    },
    {
@@ -1625,8 +1924,8 @@
     "filed": 32,
     "ginsberg": 0,
     "first": "Dec 2025",
-    "live": 50,
-    "live_g": 50,
+    "live": 57,
+    "live_g": 57,
     "live_g_first": "Dec 2025"
    },
    {
@@ -1637,8 +1936,8 @@
     "filed": 26,
     "ginsberg": 2,
     "first": "Jan 2026",
-    "live": 32,
-    "live_g": 32,
+    "live": 37,
+    "live_g": 37,
     "live_g_first": "Dec 2025"
    }
   ],
@@ -1719,13 +2018,13 @@
    "all": 1431,
    "filed_distinct": 483,
    "filed_ginsberg": 62,
-   "live": 1121,
-   "live_g": 919,
-   "ginsberg_words": 2186310,
+   "live": 1226,
+   "live_g": 1024,
+   "ginsberg_words": 2594922,
    "ginsberg_words_jul_nov": 1681410
   },
-  "ginsberg": "Mark Ginsberg is listed as a Havas-linked subcontractor with a start date of 02/01/2026 (May 18 supplemental). Today 919 of the 1,121 posts across the nine sites (82%) name him as author, including every post on FactSignal, PaxPoint, Justorium, Innovascope, Compassion Pulse and Econora; the earliest is a PaxPoint post dated Oct 29, 2025, three months before his listed start date. Output: those 919 posts total about 2.19 million words (average 2,379 per post). Since July 2026 the sites carry 499 of them, about 1.68 million words in 143 days, roughly 11,800 words a day including weekends, with weeks of 33 to 35 posts. Nineteen posts share a single publish minute (Dec 19, 2025, 15:43). Timing: in the filed copies his name appears only from September 2026 (62 of 483 distinct articles; earliest filing with a byline Sep 25, 2026), and a Dec 26, 2025 filed copy of a FactSignal article shows no byline on its first or last page. The sites' feeds show bulk edits: all 80 PaxPoint posts modified on Sep 9, 2026 and 215 posts across five sites on Nov 4, 2026. The public feed does not show what those edits changed, and the edit history is login-only, so when authorship was assigned and how the posts were drafted are not established. Two posts (PaxPoint, Nov 12, 2025; Innovascope, May 18, 2026) carry citation links tagged utm_source=chatgpt.com. No filing itemizes his pay.",
-  "brands": "Allies for Peace (site, YouTube, Rumble) first appears in the Oct 27, 2025 filing; “Friends for Peace” is the FactSignal navigation label; Sparkfire-labeled “Engagement Question” social posts appear Sep 4 to Oct 4, 2026. Stand Together for Truth (standtogetherfortruth.com, TikTok handle standtogether4truth) first appears in the Nov 23, 2026 filing (doc 107)."
+  "ginsberg": "Mark Ginsberg is listed as a Havas-linked subcontractor with a start date of 02/01/2026 (May 18 supplemental). As of Dec 24, 2026, 1,024 of the 1,226 posts across the nine sites (84%) name him as author, including every post on FactSignal, PaxPoint, Justorium, Innovascope, Compassion Pulse and Econora; the earliest is a PaxPoint post dated Oct 29, 2025, three months before his listed start date. Output: those 1,024 posts total about 2.59 million words. As of the Nov 21 scan, 499 posts since July came to about 1.68 million words in 143 days, roughly 11,800 words a day including weekends. The 104 posts since midday Nov 21 all name him and add about 400,000 words in 33 days, roughly 12,100 a day, averaging about 3,850 words a post. Nineteen posts share a single publish minute (Dec 19, 2025, 15:43). Timing: in the filed copies his name appears only from September 2026 (62 of 483 distinct articles; earliest filing with a byline Sep 25, 2026), and a Dec 26, 2025 filed copy of a FactSignal article shows no byline on its first or last page. The sites' feeds show bulk edits: all 80 PaxPoint posts modified on Sep 9, 2026 and 215 posts across five sites on Nov 4, 2026. The public feed does not show what those edits changed, and the edit history is login-only, so when authorship was assigned and how the posts were drafted are not established. Two posts (PaxPoint, Nov 12, 2025; Innovascope, May 18, 2026) carry citation links tagged utm_source=chatgpt.com. No filing itemizes his pay.",
+  "brands": "Allies for Peace (site, YouTube, Rumble) first appears in the Oct 27, 2025 filing; “Friends for Peace” is the FactSignal navigation label; Sparkfire-labeled “Engagement Question” social posts appear Sep 4 to Oct 4, 2026. Stand Together for Truth (standtogetherfortruth.com, TikTok handle standtogether4truth) first appears in the Nov 23, 2026 filing (doc 107). A Dec 2, 2026 filing (doc 111) carries the site's legal page and its Michigan and Iowa pages."
  },
  "payouts": {
   "filed_total": 31450791.4,
@@ -2831,6 +3130,95 @@
     25000.0,
     "ctxsupp2"
    ]
+  ]
+ },
+ "second_network": {
+  "asof": "Dec 24, 2026",
+  "rows": [
+   {
+    "n": "Hanover Institute for Public Policy",
+    "url": "https://hanoverinstitute.com",
+    "live": 327,
+    "first": "Jun 25, 2026",
+    "filed": "Aug 7, 2026",
+    "last": 19,
+    "says": "A research institute studying antisemitism. The About page discloses the Piro, Havas and LaPam arrangement and says that is why the site does not call itself independent."
+   },
+   {
+    "n": "IsraelFact",
+    "url": "https://israelfact.com",
+    "live": 281,
+    "first": "Aug 20, 2026",
+    "filed": "Aug 23, 2026",
+    "last": 20,
+    "says": "Israel's official record. The About page says Israel pays for the site."
+   },
+   {
+    "n": "GazaBrief",
+    "url": "https://gazabrief.com",
+    "live": 131,
+    "first": "Nov 10, 2026",
+    "filed": "Nov 11, 2026",
+    "last": 19,
+    "says": "Short briefs on Gaza. The About page describes the format and not the funder; the FARA label is in the footer."
+   }
+  ],
+  "note": "Live pages are counted from each site's own sitemap on Dec 24, 2026, and dates are the ones printed in the page data. All 739 pages carry the FARA label. Matched by title, the 58 pages dated Dec 16 and 18 are not in any Piro filing in DOJ's bulk data yet (the latest is stamped Dec 9). DOJ's bulk files can lag: one Clock Tower X filing stamped Dec 9 did not show up until Dec 18. The Guardian reported on the Hanover site in August 2026."
+ },
+ "patterns": {
+  "asof": "Dec 24, 2026",
+  "items": [
+   {
+    "k": "LDRS swaps operators",
+    "t": "LDRS Group paid Bimot Digital $151,411 on October 28, the same day Starboard registered for its own LDRS deal. Starboard then said its $500,000 pilot never went forward. Bimot's $250,000 debate-team pilot did.",
+    "docs": [
+     "star4",
+     "bim1"
+    ]
+   },
+   {
+    "k": "Stagwell shows up twice",
+    "t": "Bimot's filing names Stagwell Inc. as the owner of LDRS Group LLC. TCG's last payment on the Israel account, $85,000 for polling, went to HarrisX, which Stagwell describes as one of its companies. The filings show two separate engagements and no link between them.",
+    "docs": [
+     "bim1",
+     "tcg4"
+    ]
+   },
+   {
+    "k": "A second content network",
+    "t": "Piro now has three sites with 739 live pages between them, plus a video ad set. Clock Tower X's nine sites hold 1,226 posts. Both are paid through Havas Germany.",
+    "docs": [
+     "piro4",
+     "piro5",
+     "piro6"
+    ],
+    "href": "#ctxnet"
+   },
+   {
+    "k": "State by state",
+    "t": "Clock Tower X spent $907,687 on Iowa mailers in September. Its Stand Together for Truth site now has a Michigan page and a sign-up drive, and calls itself 'an independent community effort' beside the State of Israel label.",
+    "docs": [
+     "ctx111",
+     "ctxsupp2"
+    ]
+   },
+   {
+    "k": "Filed, but hard to see",
+    "t": "Four Clock Tower X filings from 2026 appear online only as DVD notices, and Piro's ad videos were filed on physical media. Social posts from November 30 to December 10 reached DOJ in one filing, then were refiled four times in overlapping PDFs of up to 1,200 pages.",
+    "docs": [
+     "ctxdvd",
+     "ctx120",
+     "piro5"
+    ]
+   },
+   {
+    "k": "New client, expiring order",
+    "t": "Israel's Foreign Ministry changed hands on December 10. Clock Tower X's $4.5 million monthly orders run out December 31, and no 2027 order is on file.",
+    "docs": [
+     "ctxnovdec",
+     "ctx126"
+    ]
+   }
   ]
  }
 }
