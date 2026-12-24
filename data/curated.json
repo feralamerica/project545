@@ -476,7 +476,7 @@
     "$850K Havas loan; $750K loan repayment to Parscale personally",
     "$10,000 to a congressman's victory fund mid-engagement (disclosed, personal funds, lawful)",
     "Content ledger: pieces on Tucker Carlson, Candace Owens, Joe Kent",
-    "11-site mesh built for GPT framing",
+    "Nine-site content network; the filed services agreement calls for 'GPT framing results on GPT conversations'",
     "NEW 10/30/26: $25.5M received Apr-Sep 2026; cumulative $40.5M. $18.39M disbursed; Sparkfire ~$11.4M*, Portman Road ~$4.3M*, Cavalier 'Iowa Mailers' $907,687",
     "NEW 10/5/26: order extended through Nov and Dec 2026 at $4.5M/month; campaign now runs past the midterms",
     "NEW: $5,000 contribution by Michael Shields to Friends of Jimmy Patronis disclosed; First Church of the Bible $25,000 'Event, Charitable'",
@@ -1475,7 +1475,7 @@
   {
    "name": "Havas Media Germany GmbH (managing directors: Sven Traichel, Gavin Jonderko, Andreas Lutzel, Christian Gaffal, Jan Altmeyer)",
    "role": "The Frankfurt buffer",
-   "bio": "The intermediary between the State of Israel and the American operators. Sworn in Clock Tower's exhibit as 'Supervised by: State of Israel' for this engagement. Contracts and pays Clock Tower X (the $9 million pool, then the $31.5 million order) and wired Show Faith by Works' church campaign. Files nothing in the United States itself; its US sister agency, Havas Media USA, has been separately registered since 2022 on the tourism account. The five managing directors are named on the letterhead of the June 2026 order inside a DOJ filing (Frankfurt registry HRB 57024). Professional records only; no individual conduct asserted.",
+   "bio": "The intermediary between the State of Israel and the American operators. Sworn in Clock Tower's exhibit as 'Supervised by: State of Israel' for this engagement. Contracts and pays Clock Tower X (the $9 million pool, then $40.5 million in monthly ad orders through December 2026) and wired Show Faith by Works' church campaign. Files nothing in the United States itself; its US sister agency, Havas Media USA, has been separately registered since 2022 on the tourism account. The five managing directors are named on the letterhead of the June 2026 order inside a DOJ filing (Frankfurt registry HRB 57024). Professional records only; no individual conduct asserted.",
    "docs": [
     "ctxsa",
     "ctx4",
@@ -1643,7 +1643,7 @@
   {
    "name": "Sparkfire Technologies",
    "role": "Largest disclosed recipient: “Direct Engagement”",
-   "bio": "AI texting and engagement-software vendor. Clock Tower X reports $6.5M to Sparkfire for Nov 2025 - Mar 2026 (17 payments) and further payments in Apr-Sep 2026. Its site names Jeremy Haile (CEO) and Tree McGlown (president) as co-founders (company-side claim). Not itself FARA-registered; known through Clock Tower X's disclosures. Reporting by The Intercept and Responsible Statecraft describes texts sent under “peace” brands.",
+   "bio": "AI texting and engagement-software vendor. Clock Tower X reports about $17.9M to Sparkfire from Nov 2025 through Sep 2026 (31 payments): $6.5M through March and about $11.4M* from April on. Its site names Jeremy Haile (CEO) and Tree McGlown (president) as co-founders (company-side claim). Not itself FARA-registered; known through Clock Tower X's disclosures. Reporting by The Intercept and Responsible Statecraft describes texts sent under “peace” brands.",
    "docs": [
     "ctx4",
     "ctxsupp2"
@@ -1651,6 +1651,10 @@
   }
  ],
  "updates": [
+  {
+   "date": "Dec 24, 2026",
+   "text": "Correction: the front-page list of sworn orders and the money-flow chart showed Clock Tower X at $40.5M ordered. That left out the $9M launch pool. The filed orders total $49.5M: the $9M pool (12/26/25), $31.5M for April to October (6/7/26) and $9M for November and December (10/5/26). Receipts are unchanged at $40.5M through September 30. The Pipeline page now counts three money routes, matching the front page."
+  },
   {
    "date": "Dec 24, 2026",
    "text": "Correction: this site listed Starboard (#7788) as an active leg with a $500,000 order. Starboard's November 12 amendment says the deal never went forward and ends the registration as of October 28. The order is out of the sworn-orders total and the entry is marked ended."

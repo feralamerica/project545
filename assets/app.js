@@ -77,7 +77,7 @@ function renderDashboard(){
   const imBy = {}; im.forEach(d => imBy[d.rname] = (imBy[d.rname]||0) + 1);
   // money leaderboard from curated sworn orders
   const byReg = {};
-  C.money.forEach(m => { if (/order/.test(m.basis)) { const k = m.registrant.replace(/\s*\(\d+\)/,''); byReg[k] = Math.max(byReg[k]||0, money(m.amount)); } });
+  C.money.forEach(m => { if (/order/.test(m.basis)) { const k = m.registrant.replace(/\s*\(\d+\)/,''); byReg[k] = (byReg[k]||0) + money(m.amount); } });
   const lead = Object.entries(byReg).sort((a,b) => b[1]-a[1]);
   const newest = F.registrants.filter(r => r.israel_active).sort((a,b) => (b.registered||'').localeCompare(a.registered||'')).slice(0,6);
   box.innerHTML = `
@@ -301,11 +301,11 @@ const fmtM = n => '$' + (n/1e6).toFixed(1) + 'M';
 function renderShock(){
   const P = C.payouts, N = C.ctx_network; if (!P || !N) return;
   const sp = P.recipients.find(r => r.name.startsWith('Sparkfire'));
-  const share = Math.round(sp.total / P.read_total * 100);
+  const share = Math.round(sp.total / P.filed_total * 100);
   const unitem = P.received - P.filed_total;
   const tiles = [
     {href:'#registrant=7649', n:'$4.5', suf:'M', l:'A month', d:"Israel's advertising order to one firm, Clock Tower X, April to December 2026. Sworn work orders.", to:4.5, dec:1, pre:'$', sf:'M'},
-    {href:'#payouts', n:share, suf:'%', l:'To one company', d:`Sparkfire Technologies took ${fmtM(sp.total)} of the ${fmtM(P.read_total)} itemized as paid out in 12 months. Every payment is labeled "Direct Engagement."`, to:share, dec:0, pre:'', sf:'%', hot:true},
+    {href:'#payouts', n:share, suf:'%', l:'To one company', d:`Sparkfire Technologies took ${fmtM(sp.total)} of the ${fmtM(P.filed_total)} reported paid out in 12 months. Every payment is labeled "Direct Engagement."`, to:share, dec:0, pre:'', sf:'%', hot:true},
     {href:'#ctxnet', n:N.totals.live_g, suf:'', l:'Posts, one name', d:`Of ${N.totals.live.toLocaleString()} live posts on nine Clock Tower X sites, ${N.totals.live_g.toLocaleString()} name the same author. About ${(N.totals.ginsberg_words/1e6).toFixed(2)} million words.`, to:N.totals.live_g, dec:0, pre:'', sf:'', small:' of '+N.totals.live.toLocaleString()},
     {href:'#payouts', n:(unitem/1e6).toFixed(2), l:'Not itemized', d:`${fmtM(P.received)} reported received, ${fmtM(P.filed_total)} itemized as paid out. By my calculation the filings do not say where the difference sits.`, to:unitem/1e6, dec:2, pre:'$', sf:'M'},
   ];
