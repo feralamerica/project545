@@ -326,3 +326,8 @@ footer .fl{font-family:var(--display);font-size:1.6rem;text-transform:uppercase;
 .ghead img{border-radius:50%;border:2px solid var(--silver);flex:none}
 .ghead .title{margin:0 0 4px}
 .ghead .note{margin:0}
+.gsworn{display:grid;grid-template-columns:280px 1fr;gap:20px;align-items:start}
+.gsworn>div{min-width:0}
+.gsworn figure img{display:block;width:100%;height:auto;border:1px solid var(--navy-line);border-radius:var(--radius)}
+.gsworn figcaption{font-size:.78rem;color:var(--muted);margin-top:6px}
+@media(max-width:760px){.gsworn{grid-template-columns:1fr}.gsworn figure{max-width:280px}}

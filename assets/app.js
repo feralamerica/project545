@@ -479,7 +479,7 @@ function renderGinsberg(){
   </div>
 
   <div class="sechead"><h3>What he swore to DOJ</h3></div>
-  <div class="twrap"><table><tbody>
+  <div class="gsworn"><figure><img src="assets/ginsberg-speaking.jpg" width="720" height="960" alt="Man in a red quarter-zip sweater speaking into a microphone at a podium" loading="lazy"><figcaption>Photo: Mark Ginsberg's public Facebook page.</figcaption></figure><div><div class="twrap"><table><tbody>
     <tr><td><b>Filed</b></td><td>March 3, 2026, on a short form signed under penalty of perjury</td></tr>
     <tr><td><b>Occupation</b></td><td>"Subcontractor, consultant"</td></tr>
     <tr><td><b>Citizenship</b></td><td>United States</td></tr>
@@ -490,7 +490,7 @@ function renderGinsberg(){
     <tr><td><b>Pay</b></td><td>Salary, "not based solely on services rendered to the foreign principal(s)." No amount and no payer named</td></tr>
     <tr><td><b>Start date</b></td><td>February 1, 2026, per Clock Tower X's May 18 supplemental</td></tr>
   </tbody></table></div>
-  ${docLinks(['ctxsfg','ctx4'])}
+  ${docLinks(['ctxsfg','ctx4'])}</div></div>
 
   <div class="sechead"><h3>Words published under his name, by month</h3></div>
   <div class="mchart-wrap"><div class="mchart">${G.months.map((m,i) => `<div class="mcol" title="${esc(mon(m.m,i))}: ${m.words.toLocaleString()} words in ${m.posts} posts"><div class="tot">${k(m.words)}</div><div class="stk" style="height:calc((100% - 20px) * ${(m.words/max).toFixed(4)})"><i class="s" style="flex:1 1 0"></i></div></div>`).join('')}</div>
