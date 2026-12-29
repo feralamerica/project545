@@ -519,7 +519,7 @@ function renderGinsberg(){
     <p><b>What he is paid.</b> No filing gives an amount, and he is not listed as a payee in either Clock Tower X payment appendix.</p>
   </div>
   <div class="alert amber"><b>For the record:</b> He registered with DOJ, and his form is public. No one is accusing him of breaking the law here. He is not Marc Ginsberg, the former U.S. ambassador to Morocco.</div>
-  <div class="alert"><b>Request for comment:</b> ${esc(G.comment)}</div>
+  ${G.comment ? `<div class="alert"><b>Request for comment:</b> ${esc(G.comment)}</div>` : ''}
   <p class="note">Sources: the filings linked above, ${docLink('ctx127')} and ${docLink('ctx128')}, and this site's scan of the nine sites' public feeds and pages on ${esc(G.asof)}. Counts and word totals are this site's own calculations. <a href="#ctxnet">See the full content network →</a></p>`;
 }
 
