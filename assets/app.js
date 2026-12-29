@@ -81,6 +81,7 @@ function renderDashboard(){
   const lead = Object.entries(byReg).sort((a,b) => b[1]-a[1]);
   const newest = F.registrants.filter(r => r.israel_active).sort((a,b) => (b.registered||'').localeCompare(a.registered||'')).slice(0,6);
   box.innerHTML = `
+  ${ginsFeature()}
   <div class="sechead"><h3>Start anywhere</h3></div>
   <div class="paths">${paths()}</div>
   ${patterns()}
@@ -306,7 +307,7 @@ function renderShock(){
   const tiles = [
     {href:'#registrant=7649', n:'$4.5', suf:'M', l:'A month', d:"Israel's advertising order to one firm, Clock Tower X, April to December 2026. Sworn work orders.", to:4.5, dec:1, pre:'$', sf:'M'},
     {href:'#payouts', n:share, suf:'%', l:'To one company', d:`Sparkfire Technologies took ${fmtM(sp.total)} of the ${fmtM(P.filed_total)} reported paid out in 12 months. Every payment is labeled "Direct Engagement."`, to:share, dec:0, pre:'', sf:'%', hot:true},
-    {href:'#ctxnet', n:N.totals.live_g, suf:'', l:'Posts, one name', d:`Of ${N.totals.live.toLocaleString()} live posts on nine Clock Tower X sites, ${N.totals.live_g.toLocaleString()} name the same author. About ${(N.totals.ginsberg_words/1e6).toFixed(2)} million words.`, to:N.totals.live_g, dec:0, pre:'', sf:'', small:' of '+N.totals.live.toLocaleString()},
+    {href:'#ginsberg', n:N.totals.live_g, suf:'', l:'Posts, one name', d:`Of ${N.totals.live.toLocaleString()} live posts on nine Clock Tower X sites, ${N.totals.live_g.toLocaleString()} name the same author. About ${(N.totals.ginsberg_words/1e6).toFixed(2)} million words.`, to:N.totals.live_g, dec:0, pre:'', sf:'', small:' of '+N.totals.live.toLocaleString()},
     {href:'#payouts', n:(unitem/1e6).toFixed(2), l:'Not itemized', d:`${fmtM(P.received)} reported received, ${fmtM(P.filed_total)} itemized as paid out. By my calculation, the difference is still unaccounted for in the filings.`, to:unitem/1e6, dec:2, pre:'$', sf:'M'},
   ];
   $('#shock').innerHTML = `<div class="shock">${tiles.map(t => `<a class="sk${t.hot?' hot':''}" href="${t.href}"><div class="n"><span class="cu" data-to="${t.to}" data-dec="${t.dec}" data-pre="${t.pre}" data-sf="${t.sf}">${t.pre}${Number(t.to).toFixed(t.dec)}${t.sf}</span>${t.small?`<small>${t.small}</small>`:''}</div><div class="l">${esc(t.l)}</div><div class="d">${esc(t.d)}</div></a>`).join('')}</div>
@@ -319,6 +320,10 @@ function renderShock(){
     const tick = t => { const k = Math.min(1,(t-t0)/dur), e = 1-Math.pow(1-k,3); el.textContent = pre + (to*e).toFixed(dec).replace(/\B(?=(\d{3})+(?!\d))/g, dec ? '$&' : ',') + sf; if (k<1) requestAnimationFrame(tick); else el.textContent = pre + (dec ? to.toFixed(dec) : Math.round(to).toLocaleString('en-US')) + sf; };
     requestAnimationFrame(tick);
   });
+}
+function ginsFeature(){
+  const N = C.ctx_network; if (!C.ginsberg_page || !N) return '';
+  return `<a class="path gfeat" href="#ginsberg"><img src="assets/ginsberg-doc127-p56.jpg" width="106" height="106" alt=""><div><div class="k">New page</div><h3>Mark Ginsberg</h3><p>One name on ${N.totals.live_g.toLocaleString()} articles across nine Clock Tower X websites. See what he swore to DOJ, what is published under his name, and what is yet to be verified.</p><span class="go">Open his page →</span></div></a>`;
 }
 function paths(){
   const nDocs = F ? F.stats.documents.toLocaleString() : 'Thousands of';

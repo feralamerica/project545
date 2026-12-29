@@ -336,3 +336,7 @@ footer .fl{font-family:var(--display);font-size:1.6rem;text-transform:uppercase;
 .gdoc img{display:block;width:100%;height:auto;background:#fff;border-radius:var(--radius-sm)}
 .gdoc figcaption{font-size:.8rem;color:var(--muted);margin-top:7px;line-height:1.5}
 @media(max-width:760px){.gdocs{grid-template-columns:1fr}}
+.gfeat{display:flex;gap:22px;align-items:center;margin:22px 0 6px;border-left:3px solid var(--red-bright)}
+.gfeat img{border-radius:50%;border:2px solid var(--silver);flex:none}
+.gfeat p{max-width:760px}
+@media(max-width:480px){.gfeat{gap:14px;align-items:flex-start}.gfeat img{width:72px;height:72px}}
