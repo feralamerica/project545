@@ -307,7 +307,7 @@ function renderShock(){
     {href:'#registrant=7649', n:'$4.5', suf:'M', l:'A month', d:"Israel's advertising order to one firm, Clock Tower X, April to December 2026. Sworn work orders.", to:4.5, dec:1, pre:'$', sf:'M'},
     {href:'#payouts', n:share, suf:'%', l:'To one company', d:`Sparkfire Technologies took ${fmtM(sp.total)} of the ${fmtM(P.filed_total)} reported paid out in 12 months. Every payment is labeled "Direct Engagement."`, to:share, dec:0, pre:'', sf:'%', hot:true},
     {href:'#ctxnet', n:N.totals.live_g, suf:'', l:'Posts, one name', d:`Of ${N.totals.live.toLocaleString()} live posts on nine Clock Tower X sites, ${N.totals.live_g.toLocaleString()} name the same author. About ${(N.totals.ginsberg_words/1e6).toFixed(2)} million words.`, to:N.totals.live_g, dec:0, pre:'', sf:'', small:' of '+N.totals.live.toLocaleString()},
-    {href:'#payouts', n:(unitem/1e6).toFixed(2), l:'Not itemized', d:`${fmtM(P.received)} reported received, ${fmtM(P.filed_total)} itemized as paid out. By my calculation the filings do not say where the difference sits.`, to:unitem/1e6, dec:2, pre:'$', sf:'M'},
+    {href:'#payouts', n:(unitem/1e6).toFixed(2), l:'Not itemized', d:`${fmtM(P.received)} reported received, ${fmtM(P.filed_total)} itemized as paid out. By my calculation, the difference is still unaccounted for in the filings.`, to:unitem/1e6, dec:2, pre:'$', sf:'M'},
   ];
   $('#shock').innerHTML = `<div class="shock">${tiles.map(t => `<a class="sk${t.hot?' hot':''}" href="${t.href}"><div class="n"><span class="cu" data-to="${t.to}" data-dec="${t.dec}" data-pre="${t.pre}" data-sf="${t.sf}">${t.pre}${Number(t.to).toFixed(t.dec)}${t.sf}</span>${t.small?`<small>${t.small}</small>`:''}</div><div class="l">${esc(t.l)}</div><div class="d">${esc(t.d)}</div></a>`).join('')}</div>
   <div class="shocknote">Sources: FARA #7649 supplemental statements and Exhibit A/Bs; live site scan, ${esc(N.asof)}.</div>
@@ -390,8 +390,8 @@ function renderPayouts(){
   <div class="callouts">
     <div class="callout"><h4>Sparkfire Technologies</h4><div class="big">${fmtM(sp.total)}</div><p>${sp.n} payments from ${esc(fmtD(sp.first))} to ${esc(fmtD(sp.last))}. Every one is labeled "Direct Engagement" in the filings. The largest single payment, ${fmtMoney(big[3]).replace('.00','')}, is dated ${esc(fmtD(big[0]))}.</p><p><a href="#payouts=Sparkfire%20Technologies">Filter the ledger to Sparkfire ↓</a> · <a href="#cast">Cast entry →</a></p></div>
     <div class="callout"><h4>The pace is rising</h4><div class="big">+${Math.round((rate2/rate1-1)*100)}%</div><p>Average monthly payouts went from about ${fmtM(rate1)} in the first filed six months to about ${fmtM(rate2)} in the second.</p></div>
-    <div class="callout"><h4>Not itemized</h4><div class="big">$${(unitem/1e6).toFixed(2)}M</div><p>The filings report ${fmtM(P.received)} received through 9/30/26 and ${fmtM(P.filed_total)} paid out. By my calculation, the filings do not say where the difference sits. Mark Ginsberg, listed as a subcontractor, does not appear as a payee in either appendix.</p><p><a href="#ctxnet">What he is credited with →</a></p></div>
-    <div class="callout"><h4>Open questions</h4><p><b style="color:#fff">${esc(three.name)}</b>: ${fmtMoney(three.total).replace('.00','')} in ${three.n} payments, labeled "${esc(three.purpose)}." The filings I have read do not say who owns it.</p><p><b style="color:#fff">${esc(cloud.name)}</b>: ${fmtMoney(cloud.total)}, purpose illegible in the scan.</p></div>
+    <div class="callout"><h4>Not itemized</h4><div class="big">$${(unitem/1e6).toFixed(2)}M</div><p>The filings report ${fmtM(P.received)} received through 9/30/26 and ${fmtM(P.filed_total)} paid out. By my calculation, the difference is still unaccounted for in the filings. Mark Ginsberg, listed as a subcontractor, does not appear as a payee in either appendix.</p><p><a href="#ctxnet">What he is credited with →</a></p></div>
+    <div class="callout"><h4>Yet to be verified</h4><p><b style="color:#fff">${esc(three.name)}</b>: ${fmtMoney(three.total).replace('.00','')} in ${three.n} payments, labeled "${esc(three.purpose)}." Ownership is still unconfirmed.</p><p><b style="color:#fff">${esc(cloud.name)}</b>: ${fmtMoney(cloud.total)}, purpose illegible in the scan.</p></div>
   </div>
 
   <div class="sechead"><h3>The ledger</h3></div>
@@ -440,7 +440,7 @@ function renderCtxNet(){
   const T = N.totals, sum = k => N[k].reduce((a,x)=>a+(x.reported||0),0);
   const pct = (a,b) => b ? Math.round(100*a/b)+'%' : '';
   box.innerHTML = `<h2>Clock Tower X: The Content Network ${draft(N)}</h2>
-  <p class="lede">Clock Tower X LLC (FARA #<a href="#registrant=7649">7649</a>) runs nine branded websites, places pieces in outside outlets and posts on five main social platforms, all filed as informational materials “on behalf of” HAVAS Media Network under the label “Combat Anti-Semitism.” Below, each site with the item count the company itself reports, and what the filed copies show.</p>
+  <p class="lede">Clock Tower X LLC (FARA #<a href="#registrant=7649">7649</a>) runs nine branded websites, places pieces in outside outlets and posts on five main social platforms, all filed as informational materials “on behalf of” HAVAS Media Network under the label “Combat Anti-Semitism.” Below: each site, the item count the company itself reports, and the counts from the filed copies.</p>
   <div class="stats"><div class="stat"><b>${T.all.toLocaleString()}</b><span>items reported Apr-Sep 2026</span></div><div class="stat"><b>${T.websites}</b><span>website items</span></div><div class="stat"><b>${T.outlets}</b><span>third-party outlet pieces</span></div><div class="stat"><b>${T.social}</b><span>social posts</span></div><div class="stat"><b>${T.live_g}/${T.live}</b><span>live posts naming Ginsberg (${pct(T.live_g,T.live)})</span></div><div class="stat"><b>${T.filed_ginsberg}/${T.filed_distinct}</b><span>filed articles naming Ginsberg (${pct(T.filed_ginsberg,T.filed_distinct)})</span></div></div>
   <h3>The nine sites</h3>
   <div class="twrap"><table><thead><tr><th>Site</th><th>Domain (as filed)</th><th>Reported items</th><th>Live posts</th><th>Live posts naming Ginsberg</th><th>Filed pages</th><th>Filed, Ginsberg</th><th>First filed</th><th>What it publishes</th></tr></thead><tbody>
@@ -455,7 +455,7 @@ function renderCtxNet(){
   <p class="note">Account names are cut off in the filing, so social posts cannot be split by account.</p>
   <h3>Mark Ginsberg</h3><p>${esc(N.ginsberg)}</p>
   <h3>The “peace” brands and Sparkfire</h3><p>${esc(N.brands)}</p>
-  <div class="alert"><b>Read this first:</b> ${esc(N.note)}</div>${secondNetwork()}`;
+  <div class="alert"><b>How these were counted:</b> ${esc(N.note)}</div>${secondNetwork()}`;
 }
 
 /* ---------- global search ---------- */

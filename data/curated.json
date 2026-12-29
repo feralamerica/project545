@@ -504,7 +504,7 @@
     "Asterisked recipients in the ledger: Campaign Nucleus LLC, CloudLogics LLC (asterisk unexplained in filing; verify)",
     "NEW 11/20/26: Order terms read from the 6/7/26 Exhibit AB: Havas order dated 2/6/26, “Digital Advertising” $4.5M a month Apr-Oct 2026 ($31.5M); 9/24/26 order adds Nov-Dec ($9M). The $40.5M of ad orders (nine months at $4.5M) sits on top of the $9M launch pool from the Dec 2025 amendment, so instruments total $49.5M; $40.5M has been received through 9/30/26",
     "NEW 11/20/26: Content network mapped: nine Clock Tower X-run sites plus third-party placements; 1,431 items reported for Apr-Sep 2026 (630 website, 21 outlet, 780 social). See the Network tab",
-    "NEW 11/21/26: Mark Ginsberg is named as author on 919 of 1,121 live posts across the nine sites (about 2.19M words; earliest Oct 29, 2025, before his 2/1/26 listed start), about 11,800 words a day since July 2026; in the filed copies his name appears only from Sep 2026 (62 of 483 articles). Timing of the attribution and how the posts were drafted are unresolved",
+    "NEW 11/21/26: Mark Ginsberg is named as author on 919 of 1,121 live posts across the nine sites (about 2.19M words; earliest Oct 29, 2025, before his 2/1/26 listed start), about 11,800 words a day since July 2026; in the filed copies his name appears only from Sep 2026 (62 of 483 articles). Still being verified: when his name was added and who drafted the posts",
     "NEW 11/20/26: Social posts labeled “Engagement Question (Sparkfire)” appear in published-socials reports from Sep 4, 2026",
     "NEW 12/29/26: 1,254 live posts on the nine sites, 1,052 naming Mark Ginsberg (about 2.69M words). All 28 posts added since the Dec 24 scan carry his name",
     "NEW 12/11/26: social posts from Nov 30 onward first appear in a filing stamped Dec 11; FARA sets a 48-hour filing window. Document 118 is missing from DOJ's bulk data, so an earlier copy may exist (flag)",
@@ -618,7 +618,7 @@
     "Twelve short-form registrants as of 10/19/26",
     "NEW 12/24/26: Piro material runs on three websites: Hanover Institute for Public Policy (327 live reports), IsraelFact (281 records) and GazaBrief (131 briefs). Every page I pulled carries the FARA label",
     "NEW 12/8/26: '1factaday' ad set filed: seven themes, 15 and 30 second cuts, 105 placements across YouTube, Instagram, TikTok and X",
-    "The $200K order covers three to five 15-second videos and excludes media buying; the filings do not say which order paid for the 1factaday set or its placement"
+    "The $200K order covers three to five 15-second videos and excludes media buying; still unverified: which order paid for the 1factaday set and its placement"
    ],
    "docs": [
     "piro",
@@ -1256,7 +1256,7 @@
    "date": "Nov 10 2026",
    "cat": "reg",
    "title": "GazaBrief goes live, Piro's third site",
-   "detail": "The first GazaBrief pages are dated November 10 and filed November 11. Across Piro's sites, no live page carries a date between September 30 and November 8. The $240,000 continuation order is dated October 19. The filings do not explain the pause.",
+   "detail": "The first GazaBrief pages are dated November 10 and filed November 11. Across Piro's sites, no live page carries a date between September 30 and November 8. The $240,000 continuation order is dated October 19. The reason for the pause is still unconfirmed.",
    "docs": [
     "piro4",
     "piro2"
@@ -1554,7 +1554,7 @@
   {
    "name": "Gideon Sa'ar",
    "role": "Foreign Minister of Israel",
-   "bio": "Named in Sniper Advertising's 2026 exhibit as a party to the oral agreement, the only minister-level name in any of the eight legs' filings. Being named in a registrant's description of an oral agreement is the filing's characterization; it does not establish personal negotiation.",
+   "bio": "Named in Sniper Advertising's 2026 exhibit as a party to the oral agreement, the only minister-level name in any of the eight legs' filings. The description is Sniper's own. Whether he personally took part in any negotiation is unconfirmed.",
    "docs": [
     "sni2"
    ]
@@ -1701,7 +1701,7 @@
   },
   {
    "date": "Dec 29, 2026",
-   "text": "Live counts refreshed: 1,254 posts on nine sites, 1,052 naming Mark Ginsberg. The Networks tab now says where Cognitura shows his name: in the page data, not in the visible text of the live page."
+   "text": "Live counts refreshed: 1,254 posts on nine sites, 1,052 naming Mark Ginsberg. On Cognitura his name sits only in the page data, and the Networks tab now notes that."
   },
   {
    "date": "Dec 29, 2026",
@@ -1745,7 +1745,7 @@
   },
   {
    "date": "Nov 21, 2026",
-   "text": "Mark Ginsberg's numbers added to the CTX Network tab and Cast: 919 of 1,121 live posts name him, about 2.19 million words in 13 months and roughly 11,800 words a day since July. Bulk edits (80 PaxPoint posts on Sep 9, 215 posts on Nov 4) and two ChatGPT-tagged citation links are noted, with the caveat that the public feed does not show what changed or how the posts were written."
+   "text": "Mark Ginsberg's numbers added to the CTX Network tab and Cast: 919 of 1,121 live posts name him, about 2.19 million words in 13 months and roughly 11,800 words a day since July. Bulk edits (80 PaxPoint posts on Sep 9, 215 posts on Nov 4) and two ChatGPT-tagged citation links are noted, and what changed in those edits is still to be verified."
   },
   {
    "date": "Nov 21, 2026",
@@ -1890,7 +1890,7 @@
  ],
  "ctx_network": {
   "asof": "Dec 29, 2026",
-  "note": "“Reported items” are the entries Clock Tower X listed in Item 12 of its Oct 30, 2026 supplemental (Apr 6 to Sep 30, 2026), read by OCR from a scanned PDF (about ±2%); website items include landing, About and category pages. “Live posts” are every post published on each site's WordPress feed as of Dec 29, 2026, with the author each page names today, in its text or its page data. “Filed pages” are distinct article titles found in 269 informational-materials PDFs (Oct 2025 to Nov 19, 2026; machine-read, duplicates merged by title, plus three filings read by hand); roughly one byline in nine is missed. Live authorship shows who a page names now, not what it said on the day it was filed. Treat the figures as pointers to the documents. Live counts are from Dec 29, 2026. Filed-page counts stop at Nov 19, 2026; filings 108 to 128 are not counted here.",
+  "note": "“Reported items” are the entries Clock Tower X listed in Item 12 of its Oct 30, 2026 supplemental (Apr 6 to Sep 30, 2026), read by OCR from a scanned PDF (about ±2%); website items include landing, About and category pages. “Live posts” are every post published on each site's WordPress feed as of Dec 29, 2026, with the author each page names today, in its text or its page data. “Filed pages” are distinct article titles found in 269 informational-materials PDFs (Oct 2025 to Nov 19, 2026; machine-read, duplicates merged by title, plus three filings read by hand); roughly one byline in nine is missed. Live authorship is the name on the page today, which may differ from the day it was filed. Treat the figures as pointers to the documents. Live counts are from Dec 29, 2026. Filed-page counts stop at Nov 19, 2026; filings 108 to 128 are not counted here.",
   "sites": [
    {
     "n": "FactSignal",
@@ -2083,7 +2083,7 @@
    "ginsberg_words": 2689196,
    "ginsberg_words_jul_nov": 1681410
   },
-  "ginsberg": "Mark Ginsberg is listed as a Havas-linked subcontractor with a start date of 02/01/2026 (May 18 supplemental). As of Dec 29, 2026, 1,052 of the 1,254 posts across the nine sites (84%) name him as author, including every post on FactSignal, PaxPoint, Justorium, Innovascope, Compassion Pulse and Econora; the earliest is a PaxPoint post dated Oct 29, 2025, three months before his listed start date. Output: those 1,052 posts total about 2.69 million words. As of the Nov 21 scan, 499 posts since July came to about 1.68 million words in 143 days, roughly 11,800 words a day including weekends. The 132 posts since midday Nov 21 all name him and add about 495,000 words in 38 days, roughly 13,000 a day, averaging about 3,750 words a post. Nineteen posts share a single publish minute (Dec 19, 2025, 15:43). Timing: in the filed copies his name appears only from September 2026 (62 of 483 distinct articles; earliest filing with a byline Sep 25, 2026), and a Dec 26, 2025 filed copy of a FactSignal article shows no byline on its first or last page. The sites' feeds show bulk edits: all 80 PaxPoint posts modified on Sep 9, 2026 and 215 posts across five sites on Nov 4, 2026. The public feed does not show what those edits changed, and the edit history is login-only, so when authorship was assigned and how the posts were drafted are not established. An earlier scan by this site found citation links tagged utm_source=chatgpt.com in two posts (PaxPoint, Nov 12, 2025; Innovascope, May 18, 2026). As of Dec 29 neither live page has the tag; both were last modified Nov 29, 2026. On Cognitura his name sits in the page data of 108 posts but not in the visible text, and the six Cognitura articles in the Dec 27 filing show no author. The other 25 articles in the Dec 23 and Dec 27 filings name him. No filing itemizes his pay.",
+  "ginsberg": "Mark Ginsberg is listed as a Havas-linked subcontractor with a start date of 02/01/2026 (May 18 supplemental). As of Dec 29, 2026, 1,052 of the 1,254 posts across the nine sites (84%) name him as author, including every post on FactSignal, PaxPoint, Justorium, Innovascope, Compassion Pulse and Econora; the earliest is a PaxPoint post dated Oct 29, 2025, three months before his listed start date. Output: those 1,052 posts total about 2.69 million words. As of the Nov 21 scan, 499 posts since July came to about 1.68 million words in 143 days, roughly 11,800 words a day including weekends. The 132 posts since midday Nov 21 all name him and add about 495,000 words in 38 days, roughly 13,000 a day, averaging about 3,750 words a post. Nineteen posts share a single publish minute (Dec 19, 2025, 15:43). Timing: in the filed copies his name appears only from September 2026 (62 of 483 distinct articles; earliest filing with a byline Sep 25, 2026), and a Dec 26, 2025 filed copy of a FactSignal article shows no byline on its first or last page. The sites' feeds show bulk edits: all 80 PaxPoint posts modified on Sep 9, 2026 and 215 posts across five sites on Nov 4, 2026. The edit history is behind a login. Yet to be verified: what those edits changed, when his name was added, and who drafted the posts. An earlier scan by this site found citation links tagged utm_source=chatgpt.com in two posts (PaxPoint, Nov 12, 2025; Innovascope, May 18, 2026). As of Dec 29 neither live page has the tag; both were last modified Nov 29, 2026. On Cognitura his name sits in the page data of 108 posts but not in the visible text, and the six Cognitura articles in the Dec 27 filing show no author. The other 25 articles in the Dec 23 and Dec 27 filings name him. No filing itemizes his pay.",
   "brands": "Allies for Peace (site, YouTube, Rumble) first appears in the Oct 27, 2025 filing; “Friends for Peace” is the FactSignal navigation label; Sparkfire-labeled “Engagement Question” social posts appear Sep 4 to Oct 4, 2026. Stand Together for Truth (standtogetherfortruth.com, TikTok handle standtogether4truth) first appears in the Nov 23, 2026 filing (doc 107). A Dec 2, 2026 filing (doc 111) carries the site's legal page and its Michigan and Iowa pages."
  },
  "payouts": {
@@ -3262,7 +3262,7 @@
    },
    {
     "k": "Stagwell shows up twice",
-    "t": "Bimot's filing names Stagwell Inc. as the owner of LDRS Group LLC. TCG's last payment on the Israel account, $85,000 for polling, went to HarrisX, which Stagwell describes as one of its companies. The filings show two separate engagements and no link between them.",
+    "t": "Bimot's filing names Stagwell Inc. as the owner of LDRS Group LLC. TCG's last payment on the Israel account, $85,000 for polling, went to HarrisX, which Stagwell describes as one of its companies. These are two separate engagements, and any link between them is unconfirmed.",
     "docs": [
      "bim1",
      "tcg4"
