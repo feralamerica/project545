@@ -572,7 +572,7 @@ function route(){
   const h = location.hash.replace('#','') || 'dashboard';
   const [tab, sel] = h.split('=');
   if (tab === 'registrant') { showTab('registrants'); renderRegistrants(sel); return; }
-  const known = ['dashboard','payouts','filings','registrants','network','ctxnet','ginsberg','timeline','money','cast','docs','updates','articles','beyond','method'];
+  const known = ['dashboard','payouts','filings','registrants','network','ctxnet','ginsberg','timeline','money','cast','docs','updates','articles','beyond'];
   // legacy hashes from the August site
   const legacy = {regs:'registrants'};
   const t = known.includes(tab) ? tab : (legacy[tab] || 'dashboard');
