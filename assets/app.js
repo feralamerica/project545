@@ -468,7 +468,8 @@ function renderGinsberg(){
   const rows = N.sites.slice().sort((a,b) => b.live_g - a.live_g);
   box.innerHTML = `
   <div class="eyebrow">Clock Tower X LLC · FARA #7649 · Subcontractor</div>
-  <h2 class="title">Mark Ginsberg</h2>
+  <div class="ghead"><img src="assets/ginsberg-doc127-p56.jpg" width="106" height="106" alt="Author photo shown beside Mark Ginsberg's name on Justorium"><div><h2 class="title">Mark Ginsberg</h2>
+  <p class="note">Author photo as it appears beside his name on Justorium, from ${docLink('ctx127')}, page 56.</p></div></div>
   <p class="lede">His name is on ${T.live_g.toLocaleString()} articles across nine websites that Clock Tower X runs on behalf of the State of Israel. His sworn federal form calls him a part-time subcontractor and does not mention writing. This page covers his registered role and the work published under his name.</p>
   <div class="pstrip">
     <div><b>${T.live_g.toLocaleString()}</b><span>Live posts naming him</span></div>
