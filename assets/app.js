@@ -201,7 +201,7 @@ function renderRegistrantDetail(reg){
     <div class="rhead"><h2>${esc(name)}</h2><span class="badge b-red">FARA #${esc(reg)}</span>${l?'<span class="badge b-red">Project 545 leg</span>':b?'<span class="badge b-amber">Beyond 545</span>':''}${r&&!r.israel_active?'<span class="badge b-gray">Israel principal terminated</span>':''}${draft(l)}</div>`;
   if (l) html += `<div class="panel"><h3>Curated analysis</h3>
       <div class="kv"><div>Who</div><div>${esc(l.who)}</div><div>Route</div><div>${esc(l.route)}</div><div>Money</div><div>${esc(l.money)}</div><div>Comment status</div><div style="color:var(--amber)">${esc(l.comment)}</div></div>
-      <ul style="margin:12px 0 0 18px;font-size:14px">${l.facts.map(f => `<li class="${/\(flag\)/.test(f)?'flag':/\(compliant\)|\(lawful\)/.test(f)?'ok':/^NEW/.test(f)?'new':''}" style="margin:4px 0;color:${/\(flag\)/.test(f)?'var(--red)':/\(compliant\)|\(lawful\)/.test(f)?'var(--green)':/^NEW/.test(f)?'var(--amber)':'var(--mut)'}">${esc(f.replace(/ \((flag|compliant|lawful|draft)\)/g,''))}${/\(draft\)/.test(f)?'<span class="draft">DRAFT</span>':''}</li>`).join('')}</ul>
+      <ul style="margin:12px 0 0 18px;font-size:14px">${l.facts.map(f => `<li class="${/\(flag\)/.test(f)?'flag':/\(compliant\)|\(lawful\)/.test(f)?'ok':/^NEW/.test(f)?'new':''}" style="margin:4px 0;color:${/\(flag\)/.test(f)?'#ff8a93':/\(compliant\)|\(lawful\)/.test(f)?'var(--green)':/^NEW/.test(f)?'var(--amber)':'var(--mut)'}">${esc(f.replace(/ \((flag|compliant|lawful|draft)\)/g,''))}${/\(draft\)/.test(f)?'<span class="draft">DRAFT</span>':''}</li>`).join('')}</ul>
       <h3 style="margin-top:14px">Annotated documents</h3>${docLinks(l.docs)}</div>`;
   if (b) html += `<div class="panel"><h3>${esc(b.role)}${draft(b)}</h3><p style="font-size:14px;color:var(--mut)">${esc(b.text)}</p></div>`;
   if (r) {
@@ -323,7 +323,7 @@ function renderShock(){
 }
 function ginsFeature(){
   const N = C.ctx_network; if (!C.ginsberg_page || !N) return '';
-  return `<a class="path gfeat" href="#ginsberg"><img src="assets/ginsberg-doc127-p56.jpg" width="106" height="106" alt=""><div><div class="k">New page</div><h3>Mark Ginsberg</h3><p>One name on ${N.totals.live_g.toLocaleString()} articles across nine Clock Tower X websites. See what he swore to DOJ, what is published under his name, and what is yet to be verified.</p><span class="go">Open his page →</span></div></a>`;
+  return `<a class="path gfeat" href="#ginsberg"><img src="assets/ginsberg-doc127-p56.jpg" width="106" height="106" alt=""><div><div class="k">Featured player</div><h3>Mark Ginsberg</h3><p>One name on ${N.totals.live_g.toLocaleString()} articles across nine Clock Tower X websites. See what he swore to DOJ, what is published under his name, and what is yet to be verified.</p><span class="go">Open his page →</span></div></a>`;
 }
 function paths(){
   const nDocs = F ? F.stats.documents.toLocaleString() : 'Thousands of';
