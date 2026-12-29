@@ -33,7 +33,7 @@ Promise.all([
   if (F) F.registrants.forEach(r => REG[r.reg] = r);
   renderHeader(); renderDashboard(); renderFilingsSetup(); renderRegistrants();
   renderNetwork(); renderTimeline('all',''); renderMoney(); renderCast(); renderDocs('');
-  renderUpdates(); renderArticles(); renderBeyond(); renderCtxNet(); renderShock(); renderPayouts();
+  renderUpdates(); renderArticles(); renderBeyond(); renderCtxNet(); renderGinsberg(); renderShock(); renderPayouts();
   $('#asof').textContent = C.asof;
   $('#asof2').textContent = F ? fmtD(F.synced_at.slice(0,10)) : 'unavailable';
   route();
@@ -416,7 +416,7 @@ const share = (a,b) => Math.round(a/b*100);
 
 /* ---------- cast / docs / updates / articles / beyond ---------- */
 function renderCast(){
-  $('#castbox').innerHTML = C.cast.map(p => `<div class="pcard"><h3>${esc(p.name)}</h3><span class="role">${esc(p.role)}</span>${draft(p)}<p>${esc(p.bio)}</p>${docLinks(p.docs)}</div>`).join('');
+  $('#castbox').innerHTML = C.cast.map(p => `<div class="pcard"><h3>${esc(p.name)}</h3><span class="role">${esc(p.role)}</span>${draft(p)}<p>${esc(p.bio)}</p>${p.name === 'Mark Ginsberg' && C.ginsberg_page ? '<p><a href="#ginsberg">Full page: the byline, by the numbers →</a></p>' : ''}${docLinks(p.docs)}</div>`).join('');
 }
 function renderDocs(q){
   const list = C.docs.filter(d => !q || (d.label + ' ' + d.note + ' ' + d.tags).toLowerCase().includes(q));
@@ -453,9 +453,73 @@ function renderCtxNet(){
   <div class="twrap"><table><thead><tr><th>Platform</th><th>Reported posts</th></tr></thead><tbody>${N.social.map(o=>`<tr><td>${esc(o.n)}</td><td>${o.reported}</td></tr>`).join('')}</tbody></table></div>
   <p class="note">The nine sites sum to ${sum('sites')}; the 630 website total also includes one unclassified TikTok link. Filed-page totals here cover the nine sites only; the 483 / 62 in the header cards also include outlet pieces and articles whose site could not be identified.</p>
   <p class="note">Account names are cut off in the filing, so social posts cannot be split by account.</p>
-  <h3>Mark Ginsberg</h3><p>${esc(N.ginsberg)}</p>
+  <h3>Mark Ginsberg</h3><p>${esc(N.ginsberg)}</p>${C.ginsberg_page ? '<p><a href="#ginsberg">See his full page →</a></p>' : ''}
   <h3>The “peace” brands and Sparkfire</h3><p>${esc(N.brands)}</p>
   <div class="alert"><b>How these were counted:</b> ${esc(N.note)}</div>${secondNetwork()}`;
+}
+
+/* ---------- Mark Ginsberg page (curated.ginsberg_page) ---------- */
+function renderGinsberg(){
+  const G = C.ginsberg_page, N = C.ctx_network, box = $('#ginsbox'); if (!G || !N) return; box.classList.remove('loading');
+  const T = N.totals, max = Math.max(...G.months.map(m => m.words));
+  const MN = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+  const mon = (m,i) => MN[+m.slice(5)-1] + (i === 0 || m.slice(5) === '01' ? " '" + m.slice(2,4) : '');
+  const k = n => Math.round(n/1000) + 'K';
+  const rows = N.sites.slice().sort((a,b) => b.live_g - a.live_g);
+  box.innerHTML = `
+  <div class="eyebrow">Clock Tower X LLC · FARA #7649 · Subcontractor</div>
+  <h2 class="title">Mark Ginsberg</h2>
+  <p class="lede">His name is on ${T.live_g.toLocaleString()} articles across nine websites that Clock Tower X runs on behalf of the State of Israel. His sworn federal form calls him a part-time subcontractor and does not mention writing. This page covers his registered role and the work published under his name.</p>
+  <div class="pstrip">
+    <div><b>${T.live_g.toLocaleString()}</b><span>Live posts naming him</span></div>
+    <div><b>${share(T.live_g,T.live)}%</b><span>Of all ${T.live.toLocaleString()} posts</span></div>
+    <div><b>${(T.ginsberg_words/1e6).toFixed(2)}M</b><span>Words</span></div>
+    <div><b>9 of 9</b><span>Sites with his name</span></div>
+  </div>
+
+  <div class="sechead"><h3>What he swore to DOJ</h3></div>
+  <div class="twrap"><table><tbody>
+    <tr><td><b>Filed</b></td><td>March 3, 2026, on a short form signed under penalty of perjury</td></tr>
+    <tr><td><b>Occupation</b></td><td>"Subcontractor, consultant"</td></tr>
+    <tr><td><b>Citizenship</b></td><td>United States</td></tr>
+    <tr><td><b>Foreign principal</b></td><td>HAVAS Media Network</td></tr>
+    <tr><td><b>Services</b></td><td>"Strategic communications, planning, and media services" for Havas' engagement by the State of Israel, for a nationwide U.S. campaign "to combat antisemitism"</td></tr>
+    <tr><td><b>Political activity</b></td><td>Yes</td></tr>
+    <tr><td><b>Time</b></td><td>Part time</td></tr>
+    <tr><td><b>Pay</b></td><td>Salary, "not based solely on services rendered to the foreign principal(s)." No amount and no payer named</td></tr>
+    <tr><td><b>Start date</b></td><td>February 1, 2026, per Clock Tower X's May 18 supplemental</td></tr>
+  </tbody></table></div>
+  ${docLinks(['ctxsfg','ctx4'])}
+
+  <div class="sechead"><h3>Words published under his name, by month</h3></div>
+  <div class="mchart-wrap"><div class="mchart">${G.months.map((m,i) => `<div class="mcol" title="${esc(mon(m.m,i))}: ${m.words.toLocaleString()} words in ${m.posts} posts"><div class="tot">${k(m.words)}</div><div class="stk" style="height:calc((100% - 20px) * ${(m.words/max).toFixed(4)})"><i class="s" style="flex:1 1 0"></i></div></div>`).join('')}</div>
+  <div class="mlabels">${G.months.map((m,i) => `<span>${esc(mon(m.m,i))}</span>`).join('')}</div></div>
+  <p class="note">By the date shown on each live post, through ${esc(G.asof)}. Output jumped in July 2026: ${k(G.months.find(m=>m.m==='2026-06').words)} words in June, ${k(G.months.find(m=>m.m==='2026-07').words)} in July.</p>
+  <details><summary>Show the monthly numbers as a table</summary><div class="twrap"><table><thead><tr><th>Month</th><th>Posts</th><th>Words</th></tr></thead><tbody>${G.months.map(m => `<tr><td>${MN[+m.m.slice(5)-1]} ${m.m.slice(0,4)}</td><td>${m.posts}</td><td>${m.words.toLocaleString()}</td></tr>`).join('')}</tbody></table></div></details>
+
+  <div class="sechead"><h3>Site by site</h3></div>
+  <div class="twrap"><table><thead><tr><th>Site</th><th>Posts naming him</th><th>Share of site</th><th>Words</th><th>What it publishes</th></tr></thead><tbody>
+  ${rows.map(s => `<tr><td><b>${esc(s.n)}</b></td><td>${s.live_g}</td><td>${share(s.live_g,s.live)}%</td><td>${G.words[s.domain].toLocaleString()}</td><td>${esc(s.theme)}</td></tr>`).join('')}</tbody></table></div>
+
+  <div class="sechead"><h3>What stands out</h3></div>
+  <div class="callouts">
+    <div class="callout"><h4>Dated before his start</h4><div class="big">${G.before_start}</div><p>Live posts naming him carry dates before his listed February 1 start. ${G.before_form} are dated before his March 3 form.</p></div>
+    <div class="callout"><h4>The pace</h4><div class="big">13,000</div><p>Words a day, on average, since midday November 21: 132 posts and about 495,000 words in 38 days.</p></div>
+    <div class="callout"><h4>One minute</h4><div class="big">${G.max_day}</div><p>Posts naming him share a single publish time: December 19, 2025, 15:43.</p></div>
+    <div class="callout"><h4>Two bios</h4><p>FactSignal, Innovascope and Econora call him an Israel-based writer on technology and AI. Justorium, Culturavia and Compassion Pulse call him a "journalist, digital strategist and commentator." None of these bios mentions his FARA registration. The pages do carry the State of Israel label.</p></div>
+    <div class="callout"><h4>Hidden on Cognitura</h4><div class="big">108</div><p>Cognitura posts name him in the page data but not in the visible text. The six Cognitura articles filed December 27 show no author.</p></div>
+    <div class="callout"><h4>ChatGPT-tagged links</h4><div class="big">2</div><p>An earlier scan by this site found links tagged utm_source=chatgpt.com in two posts. As of ${esc(G.asof)} the tags are gone. Both posts were last modified November 29. The tag does not show how a post was written.</p></div>
+  </div>
+
+  <div class="sechead"><h3>What the record does not show</h3></div>
+  <div class="method">
+    <p><b>Who wrote the articles.</b> A byline shows whose name is on a post. It does not show who drafted it, or whether he had help or used software.</p>
+    <p><b>When his name was added.</b> In filed copies through November 19, his name appears on ${T.filed_ginsberg} of ${T.filed_distinct} distinct articles, the earliest filed September 25, 2026. The sites were edited in bulk in September and November. Older posts may have gained his name later.</p>
+    <p><b>What he is paid.</b> No filing gives an amount, and he is not listed as a payee in either Clock Tower X payment appendix.</p>
+  </div>
+  <div class="alert amber"><b>For the record:</b> He registered with DOJ, and his form is public. Nothing on this page says he broke any law. He is not Marc Ginsberg, the former U.S. ambassador to Morocco.</div>
+  <div class="alert"><b>Request for comment:</b> ${esc(G.comment)}</div>
+  <p class="note">Sources: the filings linked above, ${docLink('ctx127')} and ${docLink('ctx128')}, and this site's scan of the nine sites' public feeds and pages on ${esc(G.asof)}. Counts and word totals are this site's own calculations. <a href="#ctxnet">See the full content network →</a></p>`;
 }
 
 /* ---------- global search ---------- */
@@ -488,7 +552,7 @@ function route(){
   const h = location.hash.replace('#','') || 'dashboard';
   const [tab, sel] = h.split('=');
   if (tab === 'registrant') { showTab('registrants'); renderRegistrants(sel); return; }
-  const known = ['dashboard','payouts','filings','registrants','network','ctxnet','timeline','money','cast','docs','updates','articles','beyond','method'];
+  const known = ['dashboard','payouts','filings','registrants','network','ctxnet','ginsberg','timeline','money','cast','docs','updates','articles','beyond','method'];
   // legacy hashes from the August site
   const legacy = {regs:'registrants'};
   const t = known.includes(tab) ? tab : (legacy[tab] || 'dashboard');

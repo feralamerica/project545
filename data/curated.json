@@ -3304,5 +3304,100 @@
     ]
    }
   ]
+ },
+ "ginsberg_page": {
+  "asof": "Dec 29, 2026",
+  "comment": "NOT YET SENT. Fill in the date sent, the deadline and any response before this page is published.",
+  "months": [
+   {
+    "m": "2025-10",
+    "posts": 16,
+    "words": 15535
+   },
+   {
+    "m": "2025-11",
+    "posts": 41,
+    "words": 42167
+   },
+   {
+    "m": "2025-12",
+    "posts": 86,
+    "words": 90136
+   },
+   {
+    "m": "2026-01",
+    "posts": 32,
+    "words": 30756
+   },
+   {
+    "m": "2026-02",
+    "posts": 43,
+    "words": 58162
+   },
+   {
+    "m": "2026-03",
+    "posts": 46,
+    "words": 56411
+   },
+   {
+    "m": "2026-04",
+    "posts": 37,
+    "words": 38543
+   },
+   {
+    "m": "2026-05",
+    "posts": 52,
+    "words": 61255
+   },
+   {
+    "m": "2026-06",
+    "posts": 67,
+    "words": 112174
+   },
+   {
+    "m": "2026-07",
+    "posts": 118,
+    "words": 347763
+   },
+   {
+    "m": "2026-08",
+    "posts": 133,
+    "words": 431813
+   },
+   {
+    "m": "2026-09",
+    "posts": 80,
+    "words": 240970
+   },
+   {
+    "m": "2026-10",
+    "posts": 117,
+    "words": 451198
+   },
+   {
+    "m": "2026-11",
+    "posts": 73,
+    "words": 321518
+   },
+   {
+    "m": "2026-12",
+    "posts": 111,
+    "words": 390795
+   }
+  ],
+  "words": {
+   "paxpoint.org": 407109,
+   "justorium.org": 372697,
+   "factsignal.org": 824369,
+   "compassionpulse.org": 100995,
+   "econora.org": 90449,
+   "innovascope.org": 146042,
+   "culturavia.org": 171493,
+   "cognitura.org": 301049,
+   "allyvia.org": 274993
+  },
+  "before_start": 175,
+  "before_form": 223,
+  "max_day": 19
  }
 }
