@@ -470,7 +470,7 @@ function renderGinsberg(){
   <div class="eyebrow">Clock Tower X LLC · FARA #7649 · Subcontractor</div>
   <div class="ghead"><img src="assets/ginsberg-doc127-p56.jpg" width="106" height="106" alt="Author photo shown beside Mark Ginsberg's name on Justorium"><div><h2 class="title">Mark Ginsberg</h2>
   <p class="note">Author photo as it appears beside his name on Justorium, from ${docLink('ctx127')}, page 56.</p></div></div>
-  <p class="lede">His name is on ${T.live_g.toLocaleString()} articles across nine websites that Clock Tower X runs on behalf of the State of Israel. His sworn federal form calls him a part-time subcontractor and does not mention writing. This page covers his registered role and the work published under his name.</p>
+  <p class="lede">His name is on ${T.live_g.toLocaleString()} articles across nine websites that Clock Tower X runs on behalf of the State of Israel. His sworn federal form calls him a part-time subcontractor and leaves out any writing. This page covers his registered role and the work published under his name.</p>
   <div class="pstrip">
     <div><b>${T.live_g.toLocaleString()}</b><span>Live posts naming him</span></div>
     <div><b>${share(T.live_g,T.live)}%</b><span>Of all ${T.live.toLocaleString()} posts</span></div>
@@ -509,16 +509,16 @@ function renderGinsberg(){
     <div class="callout"><h4>One minute</h4><div class="big">${G.max_day}</div><p>Posts naming him share a single publish time: December 19, 2025, 15:43.</p></div>
     <div class="callout"><h4>Two bios</h4><p>FactSignal, Innovascope and Econora call him an Israel-based writer on technology and AI. Justorium, Culturavia and Compassion Pulse call him a "journalist, digital strategist and commentator." None of these bios mentions his FARA registration. The pages do carry the State of Israel label.</p></div>
     <div class="callout"><h4>Hidden on Cognitura</h4><div class="big">108</div><p>Cognitura posts name him in the page data but not in the visible text. The six Cognitura articles filed December 27 show no author.</p></div>
-    <div class="callout"><h4>ChatGPT-tagged links</h4><div class="big">2</div><p>An earlier scan by this site found links tagged utm_source=chatgpt.com in two posts. As of ${esc(G.asof)} the tags are gone. Both posts were last modified November 29. The tag does not show how a post was written.</p></div>
+    <div class="callout"><h4>ChatGPT-tagged links</h4><div class="big">2</div><p>An earlier scan by this site found links tagged utm_source=chatgpt.com in two posts. As of ${esc(G.asof)} the tags are gone. Both posts were last modified November 29. How those posts were written is still unverified.</p></div>
   </div>
 
-  <div class="sechead"><h3>What the record does not show</h3></div>
+  <div class="sechead"><h3>Yet to be verified</h3></div>
   <div class="method">
-    <p><b>Who wrote the articles.</b> A byline shows whose name is on a post. It does not show who drafted it, or whether he had help or used software.</p>
-    <p><b>When his name was added.</b> In filed copies through November 19, his name appears on ${T.filed_ginsberg} of ${T.filed_distinct} distinct articles, the earliest filed September 25, 2026. The sites were edited in bulk in September and November. Older posts may have gained his name later.</p>
+    <p><b>Who wrote the articles.</b> His name is on the posts. Who drafted them, and whether he had help or used software, is unconfirmed.</p>
+    <p><b>When his name was added.</b> In filed copies through November 19, his name appears on ${T.filed_ginsberg} of ${T.filed_distinct} distinct articles, the earliest filed September 25, 2026. The sites were edited in bulk in September and November. Older posts may have gained his name later. That is still being checked.</p>
     <p><b>What he is paid.</b> No filing gives an amount, and he is not listed as a payee in either Clock Tower X payment appendix.</p>
   </div>
-  <div class="alert amber"><b>For the record:</b> He registered with DOJ, and his form is public. Nothing on this page says he broke any law. He is not Marc Ginsberg, the former U.S. ambassador to Morocco.</div>
+  <div class="alert amber"><b>For the record:</b> He registered with DOJ, and his form is public. No one is accusing him of breaking the law here. He is not Marc Ginsberg, the former U.S. ambassador to Morocco.</div>
   <div class="alert"><b>Request for comment:</b> ${esc(G.comment)}</div>
   <p class="note">Sources: the filings linked above, ${docLink('ctx127')} and ${docLink('ctx128')}, and this site's scan of the nine sites' public feeds and pages on ${esc(G.asof)}. Counts and word totals are this site's own calculations. <a href="#ctxnet">See the full content network →</a></p>`;
 }
