@@ -1697,6 +1697,10 @@
  "updates": [
   {
    "date": "Dec 29, 2026",
+   "text": "New page: Mark Ginsberg. It covers his sworn short form, his byline by month and by site, and what is yet to be verified. Linked from the Cast and Networks tabs."
+  },
+  {
+   "date": "Dec 29, 2026",
    "text": "Clock Tower X filings 127 (Dec 23) and 128 (Dec 27) reviewed: 707 pages holding 31 distinct articles and one social report of 12 posts. Twenty of the 31 articles are printed twice, which accounts for 271 of the pages."
   },
   {
@@ -3307,7 +3311,7 @@
  },
  "ginsberg_page": {
   "asof": "Dec 29, 2026",
-  "comment": "NOT YET SENT. Fill in the date sent, the deadline and any response before this page is published.",
+  "comment": "He did not respond to past requests for comment from Feral America. If he responds, his answers will be added here in full.",
   "months": [
    {
     "m": "2025-10",
