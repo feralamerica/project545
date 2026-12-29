@@ -421,7 +421,7 @@ const share = (a,b) => Math.round(a/b*100);
 
 /* ---------- cast / docs / updates / articles / beyond ---------- */
 function renderCast(){
-  $('#castbox').innerHTML = C.cast.map(p => `<div class="pcard"><h3>${esc(p.name)}</h3><span class="role">${esc(p.role)}</span>${draft(p)}<p>${esc(p.bio)}</p>${p.name === 'Mark Ginsberg' && C.ginsberg_page ? '<p><a href="#ginsberg">Full page: the byline, by the numbers →</a></p>' : ''}${docLinks(p.docs)}</div>`).join('');
+  $('#castbox').innerHTML = C.cast.map(p => `<div class="pcard"><h3>${esc(p.name)}</h3><span class="role">${esc(p.role)}</span>${draft(p)}<p>${esc(p.bio)}</p>${p.name === 'Mark Ginsberg' && C.ginsberg_page ? '<p><a href="#ginsberg">Full page: the byline, by the numbers →</a></p>' : ''}${p.name.startsWith('Mike Shields') ? '<p><a href="#payouts=Portman%20Road%20Strategies">See all 31 payments in the ledger →</a></p>' : ''}${docLinks(p.docs)}</div>`).join('');
 }
 function renderDocs(q){
   const list = C.docs.filter(d => !q || (d.label + ' ' + d.note + ' ' + d.tags).toLowerCase().includes(q));

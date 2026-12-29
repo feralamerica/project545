@@ -324,6 +324,13 @@
    "tags": "short form ginsberg subcontractor salary havas"
   },
   {
+   "id": "ctxsfs",
+   "label": "Clock Tower X, Short-Form Registration Statement of Michael Shields (filed October 24, 2025)",
+   "url": "https://efile.fara.gov/docs/7649-Short-Form-20251024-6.pdf",
+   "note": "Sworn short form: occupation 'business owner'; connection 'subcontractor'; foreign principal HAVAS Media Network; part time; compensation checked as salary 'not based solely on services rendered to the foreign principal(s),' no amount; political activity 'yes.' Discloses a $3,500 contribution to Whatley for Senate on September 29, 2025. The form leaves out Portman Road Strategies.",
+   "tags": "short form shields subcontractor portman road salary havas whatley"
+  },
+  {
    "id": "bim1",
    "label": "Bimot Digital, Exhibit A/B and $250,000 agreement (filed 11/20/26)",
    "url": "https://efile.fara.gov/docs/7802-Exhibit-AB-20261120-2.pdf",
@@ -949,6 +956,16 @@
    ]
   },
   {
+   "date": "Oct 24-30 2025",
+   "cat": "money",
+   "title": "A subcontractor registers, and Portman Road gets paid",
+   "detail": "Michael Shields files his short form on October 24. On October 30 Clock Tower X makes its first filed payment to Portman Road Strategies, the company Virginia records show he organized: $100,000 for 'Consulting.'",
+   "docs": [
+    "ctxsfs",
+    "ctx4"
+   ]
+  },
+  {
    "date": "Nov 25 2025",
    "cat": "press",
    "title": "Schnitger's first walk-back",
@@ -1517,6 +1534,16 @@
    ]
   },
   {
+   "name": "Mike Shields and Portman Road Strategies",
+   "role": "Registered subcontractor; second-largest disclosed recipient",
+   "bio": "Shields is registered on the Clock Tower X contract, and a company he organized is paid from it. He registered on October 24, 2025 as a Clock Tower X subcontractor, with a listed start date of October 8. Portman Road Strategies, LLC received its first filed payment six days after he registered. Virginia records show Mike Shields signed as organizer when the company was formed on March 5, 2018 (SCC ID S737017-6). Clock Tower X reports 31 payments to Portman Road from October 30, 2025 to September 2, 2026, about $9.26M in all: $4,952,000 through March and about $4.3M* from April on. About $8.7M is labeled 'Media Placement' and $500,000 'Consulting.' Media placement money usually passes through to ad sellers, and the filings stop at Portman Road, so how much it kept is yet to be verified. His sworn form says the work is part time and the pay is a salary 'not based solely on services rendered to the foreign principal(s),' with no amount. It leaves out Portman Road. The Intercept reported in May 2026 that Shields runs Portman Road and leads Convergence Media, and that 14 of the 18 people on the Clock Tower X team were Convergence staff. Disclosed political contributions, both lawful: $3,500 to Whatley for Senate (September 29, 2025) and $5,000 to Friends of Jimmy Patronis (July 29, 2026).",
+   "docs": [
+    "ctxsfs",
+    "ctx4",
+    "ctxsupp2"
+   ]
+  },
+  {
    "name": "Havas Media Germany GmbH (managing directors: Sven Traichel, Gavin Jonderko, Andreas Lutzel, Christian Gaffal, Jan Altmeyer)",
    "role": "The Frankfurt buffer",
    "bio": "The intermediary between the State of Israel and the American operators. Sworn in Clock Tower's exhibit as 'Supervised by: State of Israel' for this engagement. Contracts and pays Clock Tower X (the $9 million pool, then $40.5 million in monthly ad orders through December 2026) and wired Show Faith by Works' church campaign. Files nothing in the United States itself; its US sister agency, Havas Media USA, has been separately registered since 2022 on the tourism account. The five managing directors are named on the letterhead of the June 2026 order inside a DOJ filing (Frankfurt registry HRB 57024). Professional records only; no individual conduct asserted.",
@@ -1695,6 +1722,10 @@
   }
  ],
  "updates": [
+  {
+   "date": "Dec 29, 2026",
+   "text": "Mike Shields and Portman Road Strategies added to the Cast: his October 2025 short form, the Virginia formation record, and 31 filed payments totaling about $9.26M."
+  },
   {
    "date": "Dec 29, 2026",
    "text": "New page: Mark Ginsberg. It covers his sworn short form, his byline by month and by site, and what is yet to be verified. Linked from the Cast and Networks tabs."
