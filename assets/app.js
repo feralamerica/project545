@@ -310,7 +310,7 @@ function renderShock(){
     {href:'#payouts', n:(unitem/1e6).toFixed(2), l:'Not itemized', d:`${fmtM(P.received)} reported received, ${fmtM(P.filed_total)} itemized as paid out. By my calculation the filings do not say where the difference sits.`, to:unitem/1e6, dec:2, pre:'$', sf:'M'},
   ];
   $('#shock').innerHTML = `<div class="shock">${tiles.map(t => `<a class="sk${t.hot?' hot':''}" href="${t.href}"><div class="n"><span class="cu" data-to="${t.to}" data-dec="${t.dec}" data-pre="${t.pre}" data-sf="${t.sf}">${t.pre}${Number(t.to).toFixed(t.dec)}${t.sf}</span>${t.small?`<small>${t.small}</small>`:''}</div><div class="l">${esc(t.l)}</div><div class="d">${esc(t.d)}</div></a>`).join('')}</div>
-  <div class="shocknote">Sources: FARA #7649 supplemental statements and Exhibit A/Bs; live site scan, Dec 24, 2026.</div>
+  <div class="shocknote">Sources: FARA #7649 supplemental statements and Exhibit A/Bs; live site scan, ${esc(N.asof)}.</div>
   <div class="ctas"><a class="btn btn-red" href="#payouts">Follow the money</a><a class="btn btn-ghost" href="#network">Trace the pipeline</a><a class="btn btn-ghost" href="#ctxnet">Open the CTX network</a></div>`;
   const reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
   if (reduce) return;
