@@ -492,6 +492,20 @@ function renderGinsberg(){
   </tbody></table></div>
   ${docLinks(['ctxsfg','ctx4'])}</div></div>
 
+  <div class="gdocs">
+    <figure class="gdoc"><img src="assets/gins-form-pay.jpg" width="1360" height="308" alt="Items 13 and 14 of the form: part time basis is checked, and Salary: Not based solely on services rendered to the foreign principal(s) is checked with no amount" loading="lazy"><figcaption>His form, page 2: part time, on a salary, no amount given. ${docLink('ctxsfg')}</figcaption></figure>
+    <figure class="gdoc"><img src="assets/gins-form-signature.jpg" width="1360" height="335" alt="Execution section of the form, dated 03/03/2026, printed name Mark Ginsberg, signed /s/Mark Ginsberg" loading="lazy"><figcaption>His electronic signature, under penalty of perjury. Same page.</figcaption></figure>
+  </div>
+
+  <div class="sechead"><h3>How the sites present him</h3></div>
+  <div class="gdocs">
+    <figure class="gdoc"><img src="assets/gins-bio-innovascope.jpg" width="1310" height="282" alt="Innovascope About the Author box: Mark Ginsberg writes for Innovascope. Mark is an Israel-based writer and commentator on technology and artificial intelligence" loading="lazy"><figcaption>Innovascope: a tech and AI writer. First lines of the bio only; the rest is cropped. ${docLink('ctx127')}, page 66.</figcaption></figure>
+    <figure class="gdoc"><img src="assets/gins-bio-culturavia.jpg" width="1405" height="448" alt="Culturavia About the Author box: Mark Ginsberg is a journalist, digital strategist and commentator" loading="lazy"><figcaption>Culturavia: a journalist and digital strategist. Same filing, page 104.</figcaption></figure>
+  </div>
+  <div class="gdocs one">
+    <figure class="gdoc"><img src="assets/gins-byline-paxpoint.jpg" width="1405" height="645" alt="PaxPoint article Reviving the Negev Forum, dated December 22, 2026, with Mark Ginsberg's photo and byline" loading="lazy"><figcaption>A PaxPoint article under his byline, filed with DOJ the day after it was published. Same filing, page 12.</figcaption></figure>
+  </div>
+
   <div class="sechead"><h3>Words published under his name, by month</h3></div>
   <div class="mchart-wrap"><div class="mchart">${G.months.map((m,i) => `<div class="mcol" title="${esc(mon(m.m,i))}: ${m.words.toLocaleString()} words in ${m.posts} posts"><div class="tot">${k(m.words)}</div><div class="stk" style="height:calc((100% - 20px) * ${(m.words/max).toFixed(4)})"><i class="s" style="flex:1 1 0"></i></div></div>`).join('')}</div>
   <div class="mlabels">${G.months.map((m,i) => `<span>${esc(mon(m.m,i))}</span>`).join('')}</div></div>

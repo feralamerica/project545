@@ -331,3 +331,8 @@ footer .fl{font-family:var(--display);font-size:1.6rem;text-transform:uppercase;
 .gsworn figure img{display:block;width:100%;height:auto;border:1px solid var(--navy-line);border-radius:var(--radius)}
 .gsworn figcaption{font-size:.78rem;color:var(--muted);margin-top:6px}
 @media(max-width:760px){.gsworn{grid-template-columns:1fr}.gsworn figure{max-width:280px}}
+.gdocs{display:grid;grid-template-columns:1fr 1fr;gap:18px;align-items:start;margin:18px 0}
+.gdocs.one{grid-template-columns:minmax(0,760px)}
+.gdoc img{display:block;width:100%;height:auto;background:#fff;border-radius:var(--radius-sm)}
+.gdoc figcaption{font-size:.8rem;color:var(--muted);margin-top:7px;line-height:1.5}
+@media(max-width:760px){.gdocs{grid-template-columns:1fr}}
