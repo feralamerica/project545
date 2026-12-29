@@ -340,3 +340,4 @@ footer .fl{font-family:var(--display);font-size:1.6rem;text-transform:uppercase;
 .gfeat img{border-radius:50%;border:2px solid var(--silver);flex:none}
 .gfeat p{max-width:760px}
 @media(max-width:480px){.gfeat{gap:14px;align-items:flex-start}.gfeat img{width:72px;height:72px}}
+footer .fence{max-width:760px;margin:12px auto;color:var(--muted);line-height:1.6}
